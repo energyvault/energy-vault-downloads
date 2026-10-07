@@ -2990,5 +2990,85 @@
   "nombreCorto": "Mega Ultra Zero",
   "serieId": "Ultra",
   "fechaAgregado": "2026-09-28"
+},
+{
+  "modelo": 375,
+  "id": "monster.original.og_export",
+  "nombre": "Monster OG Export",
+  "nombreCorto": "OG Export",
+  "serieId": "Original",
+  "fechaAgregado": "2026-10-03"
+},
+{
+  "modelo": 376,
+  "id": "monster.original.mega_og_zero_sugar",
+  "nombre": "Monster Mega OG Zero Sugar",
+  "nombreCorto": "Mega OG Zero Sugar",
+  "serieId": "Original",
+  "fechaAgregado": "2026-10-03"
+},
+{
+  "modelo": 377,
+  "id": "monster.original.og_heavy_metal",
+  "nombre": "Monster OG Heavy Metal",
+  "nombreCorto": "OG Heavy Metal",
+  "serieId": "Original",
+  "fechaAgregado": "2026-10-03"
+},
+{
+  "modelo": 378,
+  "id": "monster.original.og_taurine_drink",
+  "nombre": "Monster OG Taurine Drink",
+  "nombreCorto": "OG Taurine Drink",
+  "serieId": "Original",
+  "fechaAgregado": "2026-10-03"
+},
+{
+  "modelo": 379,
+  "id": "monster.original.lo_carb_mega",
+  "nombre": "Monster Lo-Carb Mega",
+  "nombreCorto": "Lo-Carb Mega",
+  "serieId": "Original",
+  "fechaAgregado": "2026-10-03"
+},
+{
+  "modelo": 380,
+  "id": "monster.juice.mega_mango_loco",
+  "nombre": "Monster Mega Mango Loco",
+  "nombreCorto": "Mega Mango Loco",
+  "serieId": "Juice",
+  "fechaAgregado": "2026-10-03"
+},
+{
+  "modelo": 381,
+  "id": "monster.java.mean_bean_old",
+  "nombre": "Monster Mean Bean Old",
+  "nombreCorto": "Mean Bean Old",
+  "serieId": "Java",
+  "fechaAgregado": "2026-10-03"
+},
+{
+  "modelo": 382,
+  "id": "monster.java.loca_moca_old",
+  "nombre": "Monster Loca Moca Old",
+  "nombreCorto": "Loca Moca Old",
+  "serieId": "Java",
+  "fechaAgregado": "2026-10-03"
+},
+{
+  "modelo": 383,
+  "id": "monster.java.vanilla_light_old",
+  "nombre": "Monster Vanilla Light Old",
+  "nombreCorto": "Vanilla Light Old",
+  "serieId": "Java",
+  "fechaAgregado": "2026-10-03"
+},
+{
+  "modelo": 384,
+  "id": "monster.original.monster_lo_cal",
+  "nombre": "Monster Lo-Cal",
+  "nombreCorto": "Lo-Cal",
+  "serieId": "Original",
+  "fechaAgregado": "2026-10-03"
 }
 ]
