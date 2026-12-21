@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Publicación en Energy Vault</title>
+
+  <!-- Vista previa al pegar el enlace en WhatsApp, Telegram, X... -->
+  <meta property="og:site_name" content="Energy Vault">
+  <meta property="og:title" content="Publicación en Energy Vault">
+  <meta property="og:description" content="Mirá esta publicación de la comunidad de coleccionistas de latas.">
+  <meta property="og:image" content="https://energyvault.app/icons/Icon-512.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+
+  <!--
+    Enlace para compartir una publicación: /p/?id=<id>.
+    En Android con la app instalada, el enlace abre la app y esta
+    página ni se carga (ver .well-known/assetlinks.json). En la web
+    (o sin la app) lleva a la app web, que abre la publicación con
+    ?post=<id> después de iniciar sesión.
+  -->
+  <script>
+    (function () {
+      var id = new URLSearchParams(window.location.search).get('id') || '';
+      var uuid = /^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$/;
+      window.location.replace(uuid.test(id) ? '/?post=' + id : '/');
+    })();
+  </script>
+  <style>
+    body { background: #101810; color: #e8f0e8; font-family: sans-serif;
+           display: flex; align-items: center; justify-content: center;
+           min-height: 100vh; margin: 0; }
+    a { color: #7CFC00; }
+  </style>
+</head>
+<body>
+  <noscript><a href="/">Abrir Energy Vault</a></noscript>
+</body>
+</html>

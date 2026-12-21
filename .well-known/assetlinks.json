@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.energyvault.app",
+      "sha256_cert_fingerprints": [
+        "AE:8A:46:38:C6:E6:04:0C:27:0D:B7:13:3F:4C:F7:B2:5F:12:A3:04:FC:12:E1:00:12:CA:60:09:9D:F1:52:D1",
+        "1B:08:9C:B6:B2:F0:B6:5C:AF:BC:8A:81:F6:40:E7:EA:6D:E6:E1:92:BC:23:B0:14:A2:81:CA:09:9F:9B:CB:82"
+      ]
+    }
+  }
+]
