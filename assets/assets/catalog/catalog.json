@@ -2,7 +2,7 @@
   {
     "modelo": 1,
     "id": "monster.original",
-    "nombre": "Monster Energy Original",
+    "nombre": "Original",
     "nombreCorto": "Original",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -10,7 +10,7 @@
   {
     "modelo": 2,
     "id": "monster.mango_loco",
-    "nombre": "Monster Mango Loco",
+    "nombre": "Mango Loco",
     "nombreCorto": "Mango Loco",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -18,7 +18,7 @@
   {
     "modelo": 3,
     "id": "monster.pacific_punch",
-    "nombre": "Monster Pacific Punch",
+    "nombre": "Pacific Punch",
     "nombreCorto": "Pacific Punch",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -26,7 +26,7 @@
   {
     "modelo": 4,
     "id": "monster.pipeline_punch",
-    "nombre": "Monster Pipeline Punch",
+    "nombre": "Pipeline Punch",
     "nombreCorto": "Pipeline Punch",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -34,7 +34,7 @@
   {
     "modelo": 5,
     "id": "monster.java_mean_bean",
-    "nombre": "Monster Java Mean Bean",
+    "nombre": "Java Mean Bean",
     "nombreCorto": "Mean Bean",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -42,7 +42,7 @@
   {
     "modelo": 6,
     "id": "monster.java_loca_moca",
-    "nombre": "Monster Java Loca Moca",
+    "nombre": "Java Loca Moca",
     "nombreCorto": "Loca Moca",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -50,7 +50,7 @@
   {
     "modelo": 7,
     "id": "monster.java_salted_caramel",
-    "nombre": "Monster Java Salted Caramel",
+    "nombre": "Java Salted Caramel",
     "nombreCorto": "Salted Caramel",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -58,7 +58,7 @@
   {
     "modelo": 8,
     "id": "monster.java_cafe_latte",
-    "nombre": "Monster Java Café Latte",
+    "nombre": "Java Café Latte",
     "nombreCorto": "Café Latte",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -66,7 +66,7 @@
   {
     "modelo": 9,
     "id": "monster.java_irish_creme",
-    "nombre": "Monster Java Irish Crème",
+    "nombre": "Java Irish Crème",
     "nombreCorto": "Irish Crème",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -74,7 +74,7 @@
   {
     "modelo": 10,
     "id": "monster.java_chocolate_dubai",
-    "nombre": "Monster Java Chocolate Dubai",
+    "nombre": "Java Chocolate Dubai",
     "nombreCorto": "Chocolate Dubai",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -82,7 +82,7 @@
   {
     "modelo": 11,
     "id": "monster.java_kona_blend",
-    "nombre": "Monster Java Kona Blend",
+    "nombre": "Java Kona Blend",
     "nombreCorto": "Kona Blend",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -90,7 +90,7 @@
   {
     "modelo": 12,
     "id": "monster.java_irish_blend",
-    "nombre": "Monster Java Irish Blend",
+    "nombre": "Java Irish Blend",
     "nombreCorto": "Irish Blend",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -98,7 +98,7 @@
   {
     "modelo": 13,
     "id": "monster.java_vanilla_light",
-    "nombre": "Monster Java Vanilla Light",
+    "nombre": "Java Vanilla Light",
     "nombreCorto": "Vanilla Light",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -106,7 +106,7 @@
   {
     "modelo": 14,
     "id": "monster.java_swiss_chocolate",
-    "nombre": "Monster Java Swiss Chocolate",
+    "nombre": "Java Swiss Chocolate",
     "nombreCorto": "Swiss Chocolate",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -114,7 +114,7 @@
   {
     "modelo": 15,
     "id": "monster.java_kona_cappuccino",
-    "nombre": "Monster Java Kona Cappuccino",
+    "nombre": "Java Kona Cappuccino",
     "nombreCorto": "Kona Cappuccino",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -122,7 +122,7 @@
   {
     "modelo": 16,
     "id": "monster.java_toffee",
-    "nombre": "Monster Java Toffee",
+    "nombre": "Java Toffee",
     "nombreCorto": "Toffee",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -130,7 +130,7 @@
   {
     "modelo": 17,
     "id": "monster.java_farmers_oats",
-    "nombre": "Monster Java Farmer's Oats",
+    "nombre": "Java Farmer's Oats",
     "nombreCorto": "Farmer's Oats",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -138,7 +138,7 @@
   {
     "modelo": 18,
     "id": "monster.java_kona_cappuccino_2",
-    "nombre": "Monster Java Kona Cappuccino",
+    "nombre": "Java Kona Cappuccino",
     "nombreCorto": "Kona Cappuccino",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -146,7 +146,7 @@
   {
     "modelo": 19,
     "id": "monster.java_oatmilk",
-    "nombre": "Monster Java Oatmilk",
+    "nombre": "Java Oatmilk",
     "nombreCorto": "Oatmilk",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -154,7 +154,7 @@
   {
     "modelo": 20,
     "id": "monster.java_russian",
-    "nombre": "Monster Java Russian",
+    "nombre": "Java Russian",
     "nombreCorto": "Russian",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -162,7 +162,7 @@
   {
     "modelo": 21,
     "id": "monster.java_originale",
-    "nombre": "Monster Java Originale",
+    "nombre": "Java Originale",
     "nombreCorto": "Originale",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -170,7 +170,7 @@
   {
     "modelo": 22,
     "id": "monster.java_chai_hai",
-    "nombre": "Monster Java Chai Hai",
+    "nombre": "Java Chai Hai",
     "nombreCorto": "Chai Hai",
     "serieId": "Java",
     "fechaAgregado": "2026-09-01"
@@ -178,7 +178,7 @@
   {
     "modelo": 23,
     "id": "monster.nitro_super_dry",
-    "nombre": "Monster Nitro Super Dry",
+    "nombre": "Nitro Super Dry",
     "nombreCorto": "Nitro Super Dry",
     "serieId": "Nitro",
     "fechaAgregado": "2026-09-01"
@@ -186,7 +186,7 @@
   {
     "modelo": 24,
     "id": "monster.nitro_cosmic_peach",
-    "nombre": "Monster Nitro Cosmic Peach",
+    "nombre": "Nitro Cosmic Peach",
     "nombreCorto": "Nitro Cosmic Peach",
     "serieId": "Nitro",
     "fechaAgregado": "2026-09-01"
@@ -194,7 +194,7 @@
   {
     "modelo": 25,
     "id": "monster.nitro_blue_flash",
-    "nombre": "Monster Nitro Blue Flash",
+    "nombre": "Nitro Blue Flash",
     "nombreCorto": "Nitro Blue Flash",
     "serieId": "Nitro",
     "fechaAgregado": "2026-09-01"
@@ -202,7 +202,7 @@
   {
     "modelo": 26,
     "id": "monster.reserve_white_pineapple",
-    "nombre": "Monster Reserve White Pineapple",
+    "nombre": "Reserve White Pineapple",
     "nombreCorto": "White Pineapple",
     "serieId": "Reserve",
     "fechaAgregado": "2026-09-01"
@@ -210,7 +210,7 @@
   {
     "modelo": 27,
     "id": "monster.reserve_watermelon",
-    "nombre": "Monster Reserve Watermelon",
+    "nombre": "Reserve Watermelon",
     "nombreCorto": "Watermelon",
     "serieId": "Reserve",
     "fechaAgregado": "2026-09-01"
@@ -218,7 +218,7 @@
   {
     "modelo": 28,
     "id": "monster.reserve_kiwi_strawberry",
-    "nombre": "Monster Reserve Kiwi Strawberry",
+    "nombre": "Reserve Kiwi Strawberry",
     "nombreCorto": "Kiwi Strawberry",
     "serieId": "Reserve",
     "fechaAgregado": "2026-09-01"
@@ -226,7 +226,7 @@
   {
     "modelo": 29,
     "id": "monster.reserve_orange_dreamsicle",
-    "nombre": "Monster Reserve Orange Dreamsicle",
+    "nombre": "Reserve Orange Dreamsicle",
     "nombreCorto": "Orange Dreamsicle",
     "serieId": "Reserve",
     "fechaAgregado": "2026-09-01"
@@ -234,7 +234,7 @@
   {
     "modelo": 30,
     "id": "monster.reserve_peaches_n_creme",
-    "nombre": "Monster Reserve Peaches n’ Crème",
+    "nombre": "Reserve Peaches n’ Crème",
     "nombreCorto": "Peaches n’ Crème",
     "serieId": "Reserve",
     "fechaAgregado": "2026-09-01"
@@ -242,7 +242,7 @@
   {
     "modelo": 31,
     "id": "monster.ultra_zero",
-    "nombre": "Monster Ultra Zero",
+    "nombre": "Ultra Zero",
     "nombreCorto": "Zero Ultra",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -250,7 +250,7 @@
   {
     "modelo": 32,
     "id": "monster.ultra_red",
-    "nombre": "Monster Ultra Red",
+    "nombre": "Ultra Red",
     "nombreCorto": "Ultra Red",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -258,7 +258,7 @@
   {
     "modelo": 33,
     "id": "monster.ultra_blue",
-    "nombre": "Monster Ultra Blue",
+    "nombre": "Ultra Blue",
     "nombreCorto": "Ultra Blue",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -266,7 +266,7 @@
   {
     "modelo": 34,
     "id": "monster.ultra_black",
-    "nombre": "Monster Ultra Black",
+    "nombre": "Ultra Black",
     "nombreCorto": "Ultra Black",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -274,7 +274,7 @@
   {
     "modelo": 35,
     "id": "monster.ultra_violet",
-    "nombre": "Monster Ultra Violet",
+    "nombre": "Ultra Violet",
     "nombreCorto": "Ultra Violet",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -282,7 +282,7 @@
   {
     "modelo": 36,
     "id": "monster.ultra_sunrise",
-    "nombre": "Monster Ultra Sunrise",
+    "nombre": "Ultra Sunrise",
     "nombreCorto": "Ultra Sunrise",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -290,7 +290,7 @@
   {
     "modelo": 37,
     "id": "monster.ultra_paradise",
-    "nombre": "Monster Ultra Paradise",
+    "nombre": "Ultra Paradise",
     "nombreCorto": "Ultra Paradise",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -298,7 +298,7 @@
   {
     "modelo": 38,
     "id": "monster.ultra_watermelon",
-    "nombre": "Monster Ultra Watermelon",
+    "nombre": "Ultra Watermelon",
     "nombreCorto": "Ultra Watermelon",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -306,7 +306,7 @@
   {
     "modelo": 39,
     "id": "monster.ultra_fiesta_mango",
-    "nombre": "Monster Ultra Fiesta Mango",
+    "nombre": "Ultra Fiesta Mango",
     "nombreCorto": "Ultra Fiesta Mango",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -314,7 +314,7 @@
   {
     "modelo": 40,
     "id": "monster.ultra_gold_pineapple",
-    "nombre": "Monster Ultra Gold Pineapple",
+    "nombre": "Ultra Gold Pineapple",
     "nombreCorto": "Ultra Gold Pineapple",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -322,7 +322,7 @@
   {
     "modelo": 41,
     "id": "monster.ultra_rosa",
-    "nombre": "Monster Ultra Rosá",
+    "nombre": "Ultra Rosá",
     "nombreCorto": "Ultra Rosá",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -330,7 +330,7 @@
   {
     "modelo": 42,
     "id": "monster.ultra_peachy_keen",
-    "nombre": "Monster Ultra Peachy Keen",
+    "nombre": "Ultra Peachy Keen",
     "nombreCorto": "Ultra Peachy Keen",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -338,7 +338,7 @@
   {
     "modelo": 43,
     "id": "monster.ultra_strawberry_dreams",
-    "nombre": "Monster Ultra Strawberry Dreams",
+    "nombre": "Ultra Strawberry Dreams",
     "nombreCorto": "Ultra Strawberry Dreams",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -346,7 +346,7 @@
   {
     "modelo": 44,
     "id": "monster.ultra_fantasy_ruby_red",
-    "nombre": "Monster Ultra Fantasy Ruby Red",
+    "nombre": "Ultra Fantasy Ruby Red",
     "nombreCorto": "Ultra Fantasy Ruby Red",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -354,7 +354,7 @@
   {
     "modelo": 45,
     "id": "monster.ultra_citron",
-    "nombre": "Monster Ultra Citron",
+    "nombre": "Ultra Citron",
     "nombreCorto": "Ultra Citron",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -362,7 +362,7 @@
   {
     "modelo": 46,
     "id": "monster.ultra_vice_guava",
-    "nombre": "Monster Ultra Vice Guava",
+    "nombre": "Ultra Vice Guava",
     "nombreCorto": "Ultra Vice Guava",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -370,7 +370,7 @@
   {
     "modelo": 47,
     "id": "monster.ultra_blue_hawaiian",
-    "nombre": "Monster Ultra Blue Hawaiian",
+    "nombre": "Ultra Blue Hawaiian",
     "nombreCorto": "Ultra Blue Hawaiian",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -378,7 +378,7 @@
   {
     "modelo": 48,
     "id": "monster.ultra_wild_passion",
-    "nombre": "Monster Ultra Wild Passion",
+    "nombre": "Ultra Wild Passion",
     "nombreCorto": "Ultra Wild Passion",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -386,7 +386,7 @@
   {
     "modelo": 49,
     "id": "monster.ultra_punk_punch",
-    "nombre": "Monster Ultra Punk Punch",
+    "nombre": "Ultra Punk Punch",
     "nombreCorto": "Ultra Punk Punch",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -394,7 +394,7 @@
   {
     "modelo": 50,
     "id": "monster.ultra_red_white_blue_razz",
-    "nombre": "Monster Ultra Red White Blue Razz",
+    "nombre": "Ultra Red White Blue Razz",
     "nombreCorto": "Ultra Red White Blue Razz",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -402,7 +402,7 @@
   {
     "modelo": 51,
     "id": "monster.cafe_killer_brew_mean_bean",
-    "nombre": "Monster Killer Brew Mean Bean",
+    "nombre": "Killer Brew Mean Bean",
     "nombreCorto": "Killer Brew Mean Bean",
     "serieId": "Cafe",
     "fechaAgregado": "2026-09-01"
@@ -410,7 +410,7 @@
   {
     "modelo": 52,
     "id": "monster.cafe_killer_brew_loca_moca",
-    "nombre": "Monster Killer Brew Loca Moca",
+    "nombre": "Killer Brew Loca Moca",
     "nombreCorto": "Killer Brew Loca Moca",
     "serieId": "Cafe",
     "fechaAgregado": "2026-09-01"
@@ -418,7 +418,7 @@
   {
     "modelo": 53,
     "id": "monster.cafe_300_french_vanilla",
-    "nombre": "Monster 300 French Vanilla",
+    "nombre": "300 French Vanilla",
     "nombreCorto": "300 French Vanilla",
     "serieId": "Cafe",
     "fechaAgregado": "2026-09-01"
@@ -426,7 +426,7 @@
   {
     "modelo": 54,
     "id": "monster.cafe_300_mocha",
-    "nombre": "Monster 300 Mocha",
+    "nombre": "300 Mocha",
     "nombreCorto": "300 Mocha",
     "serieId": "Cafe",
     "fechaAgregado": "2026-09-01"
@@ -434,7 +434,7 @@
   {
     "modelo": 55,
     "id": "monster.cafe_espresso_vanilla",
-    "nombre": "Monster Espresso Vanilla",
+    "nombre": "Espresso Vanilla",
     "nombreCorto": "Espresso Vanilla",
     "serieId": "Cafe",
     "fechaAgregado": "2026-09-01"
@@ -442,7 +442,7 @@
   {
     "modelo": 56,
     "id": "monster.cafe_espresso_cream",
-    "nombre": "Monster Espresso & Cream",
+    "nombre": "Espresso & Cream",
     "nombreCorto": "Espresso & Cream",
     "serieId": "Cafe",
     "fechaAgregado": "2026-09-01"
@@ -450,7 +450,7 @@
   {
     "modelo": 57,
     "id": "monster.cafe_espresso_salted_caramel",
-    "nombre": "Monster Espresso Salted Caramel",
+    "nombre": "Espresso Salted Caramel",
     "nombreCorto": "Espresso Salted Caramel",
     "serieId": "Cafe",
     "fechaAgregado": "2026-09-01"
@@ -458,7 +458,7 @@
   {
     "modelo": 58,
     "id": "monster.cafe_vanilla",
-    "nombre": "Monster Caffé Monster Vanilla",
+    "nombre": "Caffé Monster Vanilla",
     "nombreCorto": "Caffé Monster Vanilla",
     "serieId": "Cafe",
     "fechaAgregado": "2026-09-01"
@@ -466,7 +466,7 @@
   {
     "modelo": 59,
     "id": "monster.cafe_mocha",
-    "nombre": "Monster Caffé Monster Mocha",
+    "nombre": "Caffé Monster Mocha",
     "nombreCorto": "Caffé Monster Mocha",
     "serieId": "Cafe",
     "fechaAgregado": "2026-09-01"
@@ -474,7 +474,7 @@
   {
     "modelo": 60,
     "id": "monster.cafe_salted_caramel",
-    "nombre": "Monster Caffé Monster Salted Caramel",
+    "nombre": "Caffé Monster Salted Caramel",
     "nombreCorto": "Caffé Monster Salted Caramel",
     "serieId": "Cafe",
     "fechaAgregado": "2026-09-01"
@@ -482,7 +482,7 @@
   {
     "modelo": 61,
     "id": "monster.cafe_java_nitro_cold_brew_sweet_black",
-    "nombre": "Monster Java Nitro Cold Brew Sweet Black",
+    "nombre": "Java Nitro Cold Brew Sweet Black",
     "nombreCorto": "Nitro Cold Brew Sweet Black",
     "serieId": "Cafe",
     "fechaAgregado": "2026-09-01"
@@ -490,7 +490,7 @@
   {
     "modelo": 62,
     "id": "monster.cafe_java_nitro_cold_brew_latte",
-    "nombre": "Monster Java Nitro Cold Brew Latte",
+    "nombre": "Java Nitro Cold Brew Latte",
     "nombreCorto": "Nitro Cold Brew Latte",
     "serieId": "Cafe",
     "fechaAgregado": "2026-09-01"
@@ -498,7 +498,7 @@
   {
     "modelo": 63,
     "id": "monster.ultra_fiesta",
-    "nombre": "Monster Ultra Fiesta",
+    "nombre": "Ultra Fiesta",
     "nombreCorto": "Ultra Fiesta",
     "serieId": "Ultra",
     "fechaAgregado": "2026-09-01"
@@ -506,7 +506,7 @@
   {
     "modelo": 64,
     "id": "monster.dragon_ice_tea_lemon",
-    "nombre": "Monster Dragon Ice Tea Lemon",
+    "nombre": "Dragon Ice Tea Lemon",
     "nombreCorto": "Ice Tea Lemon",
     "serieId": "Dragon",
     "fechaAgregado": "2026-09-01"
@@ -514,7 +514,7 @@
   {
     "modelo": 65,
     "id": "monster.dragon_ice_tea_peach",
-    "nombre": "Monster Dragon Ice Tea Peach",
+    "nombre": "Dragon Ice Tea Peach",
     "nombreCorto": "Ice Tea Peach",
     "serieId": "Dragon",
     "fechaAgregado": "2026-09-01"
@@ -522,7 +522,7 @@
   {
     "modelo": 66,
     "id": "monster.dragon_green_tea_2",
-    "nombre": "Monster Dragon Green Tea 2",
+    "nombre": "Dragon Green Tea 2",
     "nombreCorto": "Green Tea 2",
     "serieId": "Dragon",
     "fechaAgregado": "2026-09-01"
@@ -530,7 +530,7 @@
   {
     "modelo": 67,
     "id": "monster.dragon_white_tea",
-    "nombre": "Monster Dragon White Tea",
+    "nombre": "Dragon White Tea",
     "nombreCorto": "White Tea",
     "serieId": "Dragon",
     "fechaAgregado": "2026-09-01"
@@ -538,7 +538,7 @@
   {
     "modelo": 68,
     "id": "monster.dragon_yerba_mate",
-    "nombre": "Monster Dragon Yerba Mate",
+    "nombre": "Dragon Yerba Mate",
     "nombreCorto": "Yerba Mate",
     "serieId": "Dragon",
     "fechaAgregado": "2026-09-01"
@@ -546,7 +546,7 @@
   {
     "modelo": 69,
     "id": "monster.dragon_lemon_tea",
-    "nombre": "Monster Dragon Lemon Tea",
+    "nombre": "Dragon Lemon Tea",
     "nombreCorto": "Lemon Tea",
     "serieId": "Dragon",
     "fechaAgregado": "2026-09-01"
@@ -554,7 +554,7 @@
   {
     "modelo": 70,
     "id": "monster.dragon_peach_tea",
-    "nombre": "Monster Dragon Peach Tea",
+    "nombre": "Dragon Peach Tea",
     "nombreCorto": "Peach Tea",
     "serieId": "Dragon",
     "fechaAgregado": "2026-09-01"
@@ -562,7 +562,7 @@
   {
     "modelo": 71,
     "id": "monster.dragon_raspberry_tea",
-    "nombre": "Monster Dragon Raspberry Tea",
+    "nombre": "Dragon Raspberry Tea",
     "nombreCorto": "Raspberry Tea",
     "serieId": "Dragon",
     "fechaAgregado": "2026-09-01"
@@ -570,7 +570,7 @@
   {
     "modelo": 72,
     "id": "monster.dragon_green_tea",
-    "nombre": "Monster Dragon Green Tea",
+    "nombre": "Dragon Green Tea",
     "nombreCorto": "Green Tea",
     "serieId": "Dragon",
     "fechaAgregado": "2026-09-01"
@@ -578,7 +578,7 @@
   {
     "modelo": 73,
     "id": "monster.dragon_gold_tea_china",
-    "nombre": "Monster Dragon Gold Tea China",
+    "nombre": "Dragon Gold Tea China",
     "nombreCorto": "Gold Tea China",
     "serieId": "Dragon",
     "fechaAgregado": "2026-09-01"
@@ -586,7 +586,7 @@
   {
     "modelo": 74,
     "id": "monster.dragon_tea_china",
-    "nombre": "Monster Dragon Tea China",
+    "nombre": "Dragon Tea China",
     "nombreCorto": "Tea China",
     "serieId": "Dragon",
     "fechaAgregado": "2026-09-01"
@@ -594,7 +594,7 @@
   {
     "modelo": 75,
     "id": "monster.maxx_eclipse",
-    "nombre": "Monster MAXX Eclipse",
+    "nombre": "MAXX Eclipse",
     "nombreCorto": "Eclipse",
     "serieId": "MAXX",
     "fechaAgregado": "2026-09-01"
@@ -602,7 +602,7 @@
   {
     "modelo": 76,
     "id": "monster.maxx_mango_matic",
-    "nombre": "Monster MAXX Mango Matic",
+    "nombre": "MAXX Mango Matic",
     "nombreCorto": "Mango Matic",
     "serieId": "MAXX",
     "fechaAgregado": "2026-09-01"
@@ -610,7 +610,7 @@
   {
     "modelo": 77,
     "id": "monster.maxx_rad_red",
-    "nombre": "Monster MAXX Rad Red",
+    "nombre": "MAXX Rad Red",
     "nombreCorto": "Rad Red",
     "serieId": "MAXX",
     "fechaAgregado": "2026-09-01"
@@ -618,7 +618,7 @@
   {
     "modelo": 78,
     "id": "monster.maxx_solaris",
-    "nombre": "Monster MAXX Solaris",
+    "nombre": "MAXX Solaris",
     "nombreCorto": "Solaris",
     "serieId": "MAXX",
     "fechaAgregado": "2026-09-01"
@@ -626,7 +626,7 @@
   {
     "modelo": 79,
     "id": "monster.maxx_super_dry",
-    "nombre": "Monster MAXX Super Dry",
+    "nombre": "MAXX Super Dry",
     "nombreCorto": "Super Dry",
     "serieId": "MAXX",
     "fechaAgregado": "2026-09-01"
@@ -634,7 +634,7 @@
   {
     "modelo": 80,
     "id": "monster.tour_water_deep_well_water",
-    "nombre": "Monster Tour Water Deep Well Water",
+    "nombre": "Tour Water Deep Well Water",
     "nombreCorto": "Deep Well Water",
     "serieId": "Tour Water",
     "fechaAgregado": "2026-09-01"
@@ -642,7 +642,7 @@
   {
     "modelo": 81,
     "id": "monster.tour_water_sparkling_deep_well_water",
-    "nombre": "Monster Tour Water Sparkling Deep Well Water",
+    "nombre": "Tour Water Sparkling Deep Well Water",
     "nombreCorto": "Sparkling Deep Well Water",
     "serieId": "Tour Water",
     "fechaAgregado": "2026-09-01"
@@ -650,7 +650,7 @@
   {
     "modelo": 82,
     "id": "monster.tour_water",
-    "nombre": "Monster Tour Water",
+    "nombre": "Tour Water",
     "nombreCorto": "Tour Water",
     "serieId": "Tour Water",
     "fechaAgregado": "2026-09-01"
@@ -658,7 +658,7 @@
   {
     "modelo": 83,
     "id": "monster.tour_water_its_just_water_sparkling",
-    "nombre": "Monster Tour Water It's Just Water Sparkling",
+    "nombre": "Tour Water It's Just Water Sparkling",
     "nombreCorto": "It's Just Water Sparkling",
     "serieId": "Tour Water",
     "fechaAgregado": "2026-09-01"
@@ -666,7 +666,7 @@
   {
     "modelo": 84,
     "id": "monster.tour_water_projekt_revolution",
-    "nombre": "Monster Tour Water ProjekT Revolution",
+    "nombre": "Tour Water ProjekT Revolution",
     "nombreCorto": "ProjekT Revolution",
     "serieId": "Tour Water",
     "fechaAgregado": "2026-09-01"
@@ -674,7 +674,7 @@
   {
     "modelo": 85,
     "id": "monster.tour_water_warped_tour_04",
-    "nombre": "Monster Tour Water Warped Tour '04",
+    "nombre": "Tour Water Warped Tour '04",
     "nombreCorto": "Warped Tour '04",
     "serieId": "Tour Water",
     "fechaAgregado": "2026-09-01"
@@ -682,7 +682,7 @@
   {
     "modelo": 86,
     "id": "monster.tour_water_warped_tour_05",
-    "nombre": "Monster Tour Water Warped Tour '05",
+    "nombre": "Tour Water Warped Tour '05",
     "nombreCorto": "Warped Tour '05",
     "serieId": "Tour Water",
     "fechaAgregado": "2026-09-01"
@@ -690,7 +690,7 @@
   {
     "modelo": 87,
     "id": "monster.tour_water_warped_tour_06",
-    "nombre": "Monster Tour Water Warped Tour '06",
+    "nombre": "Tour Water Warped Tour '06",
     "nombreCorto": "Warped Tour '06",
     "serieId": "Tour Water",
     "fechaAgregado": "2026-09-01"
@@ -698,7 +698,7 @@
   {
     "modelo": 88,
     "id": "monster.tour_water_warped_tour_07",
-    "nombre": "Monster Tour Water Warped Tour '07",
+    "nombre": "Tour Water Warped Tour '07",
     "nombreCorto": "Warped Tour '07",
     "serieId": "Tour Water",
     "fechaAgregado": "2026-09-01"
@@ -706,7 +706,7 @@
   {
     "modelo": 89,
     "id": "monster.tour_water_warped_tour_08",
-    "nombre": "Monster Tour Water Warped Tour '08",
+    "nombre": "Tour Water Warped Tour '08",
     "nombreCorto": "Warped Tour '08",
     "serieId": "Tour Water",
     "fechaAgregado": "2026-09-01"
@@ -714,7 +714,7 @@
   {
     "modelo": 90,
     "id": "monster.tour_water_its_just_water",
-    "nombre": "Monster Tour Water It's Just Water",
+    "nombre": "Tour Water It's Just Water",
     "nombreCorto": "It's Just Water",
     "serieId": "Tour Water",
     "fechaAgregado": "2026-09-01"
@@ -722,7 +722,7 @@
   {
     "modelo": 91,
     "id": "monster.the_beast_mean_green",
-    "nombre": "Monster The Beast Mean Green",
+    "nombre": "The Beast Mean Green",
     "nombreCorto": "The Beast Mean Green",
     "serieId": "The Beast Unleashed",
     "fechaAgregado": "2026-09-01"
@@ -730,7 +730,7 @@
   {
     "modelo": 92,
     "id": "monster.the_beast_white_haze",
-    "nombre": "Monster The Beast White Haze",
+    "nombre": "The Beast White Haze",
     "nombreCorto": "The Beast White Haze",
     "serieId": "The Beast Unleashed",
     "fechaAgregado": "2026-09-01"
@@ -738,7 +738,7 @@
   {
     "modelo": 93,
     "id": "monster.the_beast_peach_perfect",
-    "nombre": "Monster The Beast Peach Perfect",
+    "nombre": "The Beast Peach Perfect",
     "nombreCorto": "The Beast Peach Perfect",
     "serieId": "The Beast Unleashed",
     "fechaAgregado": "2026-09-01"
@@ -746,7 +746,7 @@
   {
     "modelo": 94,
     "id": "monster.the_beast_scary_berries",
-    "nombre": "Monster The Beast Scary Berries",
+    "nombre": "The Beast Scary Berries",
     "nombreCorto": "The Beast Scary Berries",
     "serieId": "The Beast Unleashed",
     "fechaAgregado": "2026-09-01"
@@ -754,7 +754,7 @@
   {
     "modelo": 95,
     "id": "monster.the_beast_killer_sunrise",
-    "nombre": "Monster The Beast Killer Sunrise",
+    "nombre": "The Beast Killer Sunrise",
     "nombreCorto": "The Beast Killer Sunrise",
     "serieId": "The Beast Unleashed",
     "fechaAgregado": "2026-09-01"
@@ -762,7 +762,7 @@
   {
     "modelo": 96,
     "id": "monster.the_beast_gnarly_grape",
-    "nombre": "Monster The Beast Gnarly Grape",
+    "nombre": "The Beast Gnarly Grape",
     "nombreCorto": "The Beast Gnarly Grape",
     "serieId": "The Beast Unleashed",
     "fechaAgregado": "2026-09-01"
@@ -770,7 +770,7 @@
   {
     "modelo": 97,
     "id": "monster.the_beast_pink_poison",
-    "nombre": "Monster The Beast Pink Poison",
+    "nombre": "The Beast Pink Poison",
     "nombreCorto": "The Beast Pink Poison",
     "serieId": "The Beast Unleashed",
     "fechaAgregado": "2026-09-01"
@@ -778,7 +778,7 @@
   {
     "modelo": 98,
     "id": "monster.the_beast_mean_green_2",
-    "nombre": "Monster The Beast Mean Green",
+    "nombre": "The Beast Mean Green",
     "nombreCorto": "The Beast Mean Green",
     "serieId": "The Beast Unleashed",
     "fechaAgregado": "2026-09-01"
@@ -786,7 +786,7 @@
   {
     "modelo": 99,
     "id": "monster.the_beast_white_haze_2",
-    "nombre": "Monster The Beast White Haze",
+    "nombre": "The Beast White Haze",
     "nombreCorto": "The Beast White Haze",
     "serieId": "The Beast Unleashed",
     "fechaAgregado": "2026-09-01"
@@ -794,7 +794,7 @@
   {
     "modelo": 100,
     "id": "monster.the_beast_scary_berries_2",
-    "nombre": "Monster The Beast Scary Berries",
+    "nombre": "The Beast Scary Berries",
     "nombreCorto": "The Beast Scary Berries",
     "serieId": "The Beast Unleashed",
     "fechaAgregado": "2026-09-01"
@@ -802,7 +802,7 @@
   {
     "modelo": 101,
     "id": "monster.the_beast_peach_perfect_2",
-    "nombre": "Monster The Beast Peach Perfect",
+    "nombre": "The Beast Peach Perfect",
     "nombreCorto": "The Beast Peach Perfect",
     "serieId": "The Beast Unleashed",
     "fechaAgregado": "2026-09-01"
@@ -810,7 +810,7 @@
   {
     "modelo": 102,
     "id": "monster.the_beast_perfect_10_tiki_terror",
-    "nombre": "Monster The Beast Tiki Terror",
+    "nombre": "The Beast Tiki Terror",
     "nombreCorto": "The Beast Tiki Terror",
     "serieId": "The Beast Perfect 10",
     "fechaAgregado": "2026-09-01"
@@ -818,7 +818,7 @@
   {
     "modelo": 103,
     "id": "monster.the_beast_perfect_10_scary_berries",
-    "nombre": "Monster The Beast Scary Berries",
+    "nombre": "The Beast Scary Berries",
     "nombreCorto": "The Beast Scary Berries",
     "serieId": "The Beast Perfect 10",
     "fechaAgregado": "2026-09-01"
@@ -826,7 +826,7 @@
   {
     "modelo": 104,
     "id": "monster.the_beast_perfect_10_gnarly_grape",
-    "nombre": "Monster The Beast Gnarly Grape",
+    "nombre": "The Beast Gnarly Grape",
     "nombreCorto": "The Beast Gnarly Grape",
     "serieId": "The Beast Perfect 10",
     "fechaAgregado": "2026-09-01"
@@ -834,7 +834,7 @@
   {
     "modelo": 105,
     "id": "monster.the_beast_perfect_10_mean_green",
-    "nombre": "Monster The Beast Mean Green",
+    "nombre": "The Beast Mean Green",
     "nombreCorto": "The Beast Mean Green",
     "serieId": "The Beast Perfect 10",
     "fechaAgregado": "2026-09-01"
@@ -842,7 +842,7 @@
   {
     "modelo": 106,
     "id": "monster.beast_tea_original",
-    "nombre": "Monster Beast Tea Original",
+    "nombre": "Beast Tea Original",
     "nombreCorto": "Beast Tea Original",
     "serieId": "Nasty Beast Hard Tea",
     "fechaAgregado": "2026-09-01"
@@ -850,7 +850,7 @@
   {
     "modelo": 107,
     "id": "monster.beast_tea_tea_lemonade",
-    "nombre": "Monster Beast Tea Tea + Lemonade",
+    "nombre": "Beast Tea Tea + Lemonade",
     "nombreCorto": "Beast Tea Tea + Lemonade",
     "serieId": "Nasty Beast Hard Tea",
     "fechaAgregado": "2026-09-01"
@@ -858,7 +858,7 @@
   {
     "modelo": 108,
     "id": "monster.beast_tea_tea_lemonade_2",
-    "nombre": "Monster Beast Tea Tea + Lemonade",
+    "nombre": "Beast Tea Tea + Lemonade",
     "nombreCorto": "Beast Tea Tea + Lemonade",
     "serieId": "Nasty Beast Hard Tea",
     "fechaAgregado": "2026-09-01"
@@ -866,7 +866,7 @@
   {
     "modelo": 109,
     "id": "monster.beast_tea_original_2",
-    "nombre": "Monster Beast Tea Original",
+    "nombre": "Beast Tea Original",
     "nombreCorto": "Beast Tea Original",
     "serieId": "Nasty Beast Hard Tea",
     "fechaAgregado": "2026-09-01"
@@ -874,7 +874,7 @@
   {
     "modelo": 110,
     "id": "monster.nasty_beast_peach",
-    "nombre": "Monster Nasty Beast Peach",
+    "nombre": "Nasty Beast Peach",
     "nombreCorto": "Nasty Beast Peach",
     "serieId": "Nasty Beast Hard Tea",
     "fechaAgregado": "2026-09-01"
@@ -882,7 +882,7 @@
   {
     "modelo": 111,
     "id": "monster.nasty_beast_green_tea",
-    "nombre": "Monster Nasty Beast Green Tea",
+    "nombre": "Nasty Beast Green Tea",
     "nombreCorto": "Nasty Beast Green Tea",
     "serieId": "Nasty Beast Hard Tea",
     "fechaAgregado": "2026-09-01"
@@ -890,7 +890,7 @@
   {
     "modelo": 112,
     "id": "monster.nasty_beast_original",
-    "nombre": "Monster Nasty Beast Original",
+    "nombre": "Nasty Beast Original",
     "nombreCorto": "Nasty Beast Original",
     "serieId": "Nasty Beast Hard Tea",
     "fechaAgregado": "2026-09-01"
@@ -898,7 +898,7 @@
   {
     "modelo": 113,
     "id": "monster.nasty_beast_tea_lemonade",
-    "nombre": "Monster Nasty Beast Tea + Lemonade",
+    "nombre": "Nasty Beast Tea + Lemonade",
     "nombreCorto": "Nasty Beast Tea + Lemonade",
     "serieId": "Nasty Beast Hard Tea",
     "fechaAgregado": "2026-09-01"
@@ -906,7 +906,7 @@
   {
     "modelo": 114,
     "id": "monster.blind_lemon_original_lemonade",
-    "nombre": "Monster Blind Lemon Original Lemonade",
+    "nombre": "Blind Lemon Original Lemonade",
     "nombreCorto": "Original Lemonade",
     "serieId": "Blind Lemon",
     "fechaAgregado": "2026-09-01"
@@ -914,7 +914,7 @@
   {
     "modelo": 115,
     "id": "monster.blind_lemon_cherry_lemonade",
-    "nombre": "Monster Blind Lemon Cherry Lemonade",
+    "nombre": "Blind Lemon Cherry Lemonade",
     "nombreCorto": "Cherry Lemonade",
     "serieId": "Blind Lemon",
     "fechaAgregado": "2026-09-01"
@@ -922,7 +922,7 @@
   {
     "modelo": 116,
     "id": "monster.blind_lemon_strawberry_lemonade",
-    "nombre": "Monster Blind Lemon Strawberry Lemonade",
+    "nombre": "Blind Lemon Strawberry Lemonade",
     "nombreCorto": "Strawberry Lemonade",
     "serieId": "Blind Lemon",
     "fechaAgregado": "2026-09-01"
@@ -930,7 +930,7 @@
   {
     "modelo": 117,
     "id": "monster.blind_lemon_peach_lemonade",
-    "nombre": "Monster Blind Lemon Peach Lemonade",
+    "nombre": "Blind Lemon Peach Lemonade",
     "nombreCorto": "Peach Lemonade",
     "serieId": "Blind Lemon",
     "fechaAgregado": "2026-09-01"
@@ -938,7 +938,7 @@
   {
     "modelo": 118,
     "id": "monster.blind_lemon_original_lemonade_2",
-    "nombre": "Monster Blind Lemon Original Lemonade",
+    "nombre": "Blind Lemon Original Lemonade",
     "nombreCorto": "Original Lemonade",
     "serieId": "Blind Lemon",
     "fechaAgregado": "2026-09-01"
@@ -946,7 +946,7 @@
   {
     "modelo": 119,
     "id": "monster.blind_lemon_strawberry_lemonade_2",
-    "nombre": "Monster Blind Lemon Strawberry Lemonade",
+    "nombre": "Blind Lemon Strawberry Lemonade",
     "nombreCorto": "Strawberry Lemonade",
     "serieId": "Blind Lemon",
     "fechaAgregado": "2026-09-01"
@@ -954,7 +954,7 @@
   {
     "modelo": 120,
     "id": "monster.blind_lemon_liberty_lemonade",
-    "nombre": "Monster Blind Lemon Liberty Lemonade",
+    "nombre": "Blind Lemon Liberty Lemonade",
     "nombreCorto": "Liberty Lemonade",
     "serieId": "Blind Lemon",
     "fechaAgregado": "2026-09-01"
@@ -962,7 +962,7 @@
   {
     "modelo": 121,
     "id": "monster.hydro_mean_green",
-    "nombre": "Monster Hydro Mean Green",
+    "nombre": "Hydro Mean Green",
     "nombreCorto": "Hydro Mean Green",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -970,7 +970,7 @@
   {
     "modelo": 122,
     "id": "monster.hydro_manic_melon",
-    "nombre": "Monster Hydro Manic Melon",
+    "nombre": "Hydro Manic Melon",
     "nombreCorto": "Hydro Manic Melon",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -978,7 +978,7 @@
   {
     "modelo": 123,
     "id": "monster.hydro_zero_sugar_2",
-    "nombre": "Monster Hydro Zero Sugar",
+    "nombre": "Hydro Zero Sugar",
     "nombreCorto": "Hydro Zero Sugar",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -986,7 +986,7 @@
   {
     "modelo": 124,
     "id": "monster.hydro_tropical_thunder_2",
-    "nombre": "Monster Hydro Tropical Thunder",
+    "nombre": "Hydro Tropical Thunder",
     "nombreCorto": "Hydro Tropical Thunder",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -994,7 +994,7 @@
   {
     "modelo": 125,
     "id": "monster.hydro_blue_ice_2",
-    "nombre": "Monster Hydro Blue Ice",
+    "nombre": "Hydro Blue Ice",
     "nombreCorto": "Hydro Blue Ice",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -1002,7 +1002,7 @@
   {
     "modelo": 126,
     "id": "monster.hydro_purple_passion_2",
-    "nombre": "Monster Hydro Purple Passion",
+    "nombre": "Hydro Purple Passion",
     "nombreCorto": "Hydro Purple Passion",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -1010,7 +1010,7 @@
   {
     "modelo": 127,
     "id": "monster.hydro_zero_sugar",
-    "nombre": "Monster Hydro Zero Sugar",
+    "nombre": "Hydro Zero Sugar",
     "nombreCorto": "Hydro Zero Sugar",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -1018,7 +1018,7 @@
   {
     "modelo": 128,
     "id": "monster.hydro_tropical_thunder",
-    "nombre": "Monster Hydro Tropical Thunder",
+    "nombre": "Hydro Tropical Thunder",
     "nombreCorto": "Hydro Tropical Thunder",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -1026,7 +1026,7 @@
   {
     "modelo": 129,
     "id": "monster.hydro_purple_passion",
-    "nombre": "Monster Hydro Purple Passion",
+    "nombre": "Hydro Purple Passion",
     "nombreCorto": "Hydro Purple Passion",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -1034,7 +1034,7 @@
   {
     "modelo": 130,
     "id": "monster.hydro_blue_ice",
-    "nombre": "Monster Hydro Blue Ice",
+    "nombre": "Hydro Blue Ice",
     "nombreCorto": "Hydro Blue Ice",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -1042,7 +1042,7 @@
   {
     "modelo": 131,
     "id": "monster.hydro_super_sport_blue_streak",
-    "nombre": "Monster Hydro Super Sport Blue Streak",
+    "nombre": "Hydro Super Sport Blue Streak",
     "nombreCorto": "Hydro Super Sport Blue Streak",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -1050,7 +1050,7 @@
   {
     "modelo": 132,
     "id": "monster.hydro_super_sport_red_dawg",
-    "nombre": "Monster Hydro Super Sport Red Dawg",
+    "nombre": "Hydro Super Sport Red Dawg",
     "nombreCorto": "Hydro Super Sport Red Dawg",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -1058,7 +1058,7 @@
   {
     "modelo": 133,
     "id": "monster.hydro_manic_melon_2",
-    "nombre": "Monster Hydro Manic Melon",
+    "nombre": "Hydro Manic Melon",
     "nombreCorto": "Hydro Manic Melon",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -1066,7 +1066,7 @@
   {
     "modelo": 134,
     "id": "monster.hydro_tropical_thunder_3",
-    "nombre": "Monster Hydro Tropical Thunder",
+    "nombre": "Hydro Tropical Thunder",
     "nombreCorto": "Hydro Tropical Thunder",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -1074,7 +1074,7 @@
   {
     "modelo": 135,
     "id": "monster.hydro_mean_green_2",
-    "nombre": "Monster Hydro Mean Green",
+    "nombre": "Hydro Mean Green",
     "nombreCorto": "Hydro Mean Green",
     "serieId": "Hydro",
     "fechaAgregado": "2026-09-01"
@@ -1082,7 +1082,7 @@
   {
     "modelo": 136,
     "id": "monster.hydrosport_super_fuel_charge",
-    "nombre": "Monster Hydrosport Super Fuel Charge",
+    "nombre": "Hydrosport Super Fuel Charge",
     "nombreCorto": "Hydrosport Super Fuel Charge",
     "serieId": "Hydrosports Super Fuel",
     "fechaAgregado": "2026-09-01"
@@ -1090,7 +1090,7 @@
   {
     "modelo": 137,
     "id": "monster.hydrosport_super_fuel_hang_time",
-    "nombre": "Monster Hydrosport Super Fuel Hang Time",
+    "nombre": "Hydrosport Super Fuel Hang Time",
     "nombreCorto": "Hydrosport Super Fuel Hang Time",
     "serieId": "Hydrosports Super Fuel",
     "fechaAgregado": "2026-09-01"
@@ -1098,7 +1098,7 @@
   {
     "modelo": 138,
     "id": "monster.hydrosport_super_fuel_striker",
-    "nombre": "Monster Hydrosport Super Fuel Striker",
+    "nombre": "Hydrosport Super Fuel Striker",
     "nombreCorto": "Hydrosport Super Fuel Striker",
     "serieId": "Hydrosports Super Fuel",
     "fechaAgregado": "2026-09-01"
@@ -1106,119 +1106,119 @@
   {
     "modelo": 139,
     "id": "monster.muscle_vainilla",
-    "nombre": "Monster Muscle Vainilla",
-    "nombreCorto": "Monster Muscle Vainilla",
+    "nombre": "Muscle Vainilla",
+    "nombreCorto": "Muscle Vainilla",
     "serieId": "Muscle",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 140,
     "id": "monster.muscle_chocolate",
-    "nombre": "Monster Muscle Chocolate",
-    "nombreCorto": "Monster Muscle Chocolate",
+    "nombre": "Muscle Chocolate",
+    "nombreCorto": "Muscle Chocolate",
     "serieId": "Muscle",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 141,
     "id": "monster.muscle_vainilla_2",
-    "nombre": "Monster Muscle Vainilla",
-    "nombreCorto": "Monster Muscle Vainilla",
+    "nombre": "Muscle Vainilla",
+    "nombreCorto": "Muscle Vainilla",
     "serieId": "Muscle",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 142,
     "id": "monster.muscle_chocolate_2",
-    "nombre": "Monster Muscle Chocolate",
-    "nombreCorto": "Monster Muscle Chocolate",
+    "nombre": "Muscle Chocolate",
+    "nombreCorto": "Muscle Chocolate",
     "serieId": "Muscle",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 143,
     "id": "monster.muscle_banana",
-    "nombre": "Monster Muscle Banana",
-    "nombreCorto": "Monster Muscle Banana",
+    "nombre": "Muscle Banana",
+    "nombreCorto": "Muscle Banana",
     "serieId": "Muscle",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 144,
     "id": "monster.muscle_strawberry",
-    "nombre": "Monster Muscle Strawberry",
-    "nombreCorto": "Monster Muscle Strawberry",
+    "nombre": "Muscle Strawberry",
+    "nombreCorto": "Muscle Strawberry",
     "serieId": "Muscle",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 145,
     "id": "monster.muscle_vainilla_3",
-    "nombre": "Monster Muscle Vainilla",
-    "nombreCorto": "Monster Muscle Vainilla",
+    "nombre": "Muscle Vainilla",
+    "nombreCorto": "Muscle Vainilla",
     "serieId": "Muscle",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 146,
     "id": "monster.muscle_peanut_butter_cup",
-    "nombre": "Monster Muscle Peanut Butter Cup",
-    "nombreCorto": "Monster Muscle Peanut Butter Cup",
+    "nombre": "Muscle Peanut Butter Cup",
+    "nombreCorto": "Muscle Peanut Butter Cup",
     "serieId": "Muscle",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 147,
     "id": "monster.muscle_chocolate_3",
-    "nombre": "Monster Muscle Chocolate",
-    "nombreCorto": "Monster Muscle Chocolate",
+    "nombre": "Muscle Chocolate",
+    "nombreCorto": "Muscle Chocolate",
     "serieId": "Muscle",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 148,
     "id": "monster.muscle_coffee",
-    "nombre": "Monster Muscle Coffee",
-    "nombreCorto": "Monster Muscle Coffee",
+    "nombre": "Muscle Coffee",
+    "nombreCorto": "Muscle Coffee",
     "serieId": "Muscle",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 149,
     "id": "monster.muscle_strawberry_2",
-    "nombre": "Monster Muscle Strawberry",
-    "nombreCorto": "Monster Muscle Strawberry",
+    "nombre": "Muscle Strawberry",
+    "nombreCorto": "Muscle Strawberry",
     "serieId": "Muscle",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 150,
     "id": "monster.hitman_energy_shooter",
-    "nombre": "Monster Hitman Energy Shooter",
-    "nombreCorto": "Monster Hitman Energy Shooter",
+    "nombre": "Hitman Energy Shooter",
+    "nombreCorto": "Hitman Energy Shooter",
     "serieId": "Hitman",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 151,
     "id": "monster.lobo_energy_shooter",
-    "nombre": "Monster LoBo Energy Shooter",
-    "nombreCorto": "Monster LoBo Energy Shooter",
+    "nombre": "LoBo Energy Shooter",
+    "nombreCorto": "LoBo Energy Shooter",
     "serieId": "Hitman",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 152,
     "id": "monster.sniper_energy_shooter",
-    "nombre": "Monster Sniper Energy Shooter",
-    "nombreCorto": "Monster Sniper Energy Shooter",
+    "nombre": "Sniper Energy Shooter",
+    "nombreCorto": "Sniper Energy Shooter",
     "serieId": "Hitman",
     "fechaAgregado": "2026-09-01"
   },
   {
     "modelo": 153,
     "id": "monster.nitrous_super_dry",
-    "nombre": "Monster Nitrous Super Dry",
+    "nombre": "Nitrous Super Dry",
     "nombreCorto": "Nitrous Super Dry",
     "serieId": "Extra Strength Nitrous",
     "fechaAgregado": "2026-09-01"
@@ -1226,7 +1226,7 @@
   {
     "modelo": 154,
     "id": "monster.extra_strength_super_dry",
-    "nombre": "Monster Extra Strength Super Dry",
+    "nombre": "Extra Strength Super Dry",
     "nombreCorto": "Extra Strength Super Dry",
     "serieId": "Extra Strength Nitrous",
     "fechaAgregado": "2026-09-01"
@@ -1234,7 +1234,7 @@
   {
     "modelo": 155,
     "id": "monster.nitrous_killer_b",
-    "nombre": "Monster Nitrous Killer-B",
+    "nombre": "Nitrous Killer-B",
     "nombreCorto": "Nitrous Killer-B",
     "serieId": "Extra Strength Nitrous",
     "fechaAgregado": "2026-09-01"
@@ -1242,7 +1242,7 @@
   {
     "modelo": 156,
     "id": "monster.extra_strength_killer_b",
-    "nombre": "Monster Extra Strength Killer-B",
+    "nombre": "Extra Strength Killer-B",
     "nombreCorto": "Extra Strength Killer-B",
     "serieId": "Extra Strength Nitrous",
     "fechaAgregado": "2026-09-01"
@@ -1250,7 +1250,7 @@
   {
     "modelo": 157,
     "id": "monster.nitrous_anti_gravity",
-    "nombre": "Monster Nitrous Anti Gravity",
+    "nombre": "Nitrous Anti Gravity",
     "nombreCorto": "Nitrous Anti Gravity",
     "serieId": "Extra Strength Nitrous",
     "fechaAgregado": "2026-09-01"
@@ -1258,7 +1258,7 @@
   {
     "modelo": 158,
     "id": "monster.extra_strength_anti_gravity",
-    "nombre": "Monster Extra Strength Anti Gravity",
+    "nombre": "Extra Strength Anti Gravity",
     "nombreCorto": "Extra Strength Anti Gravity",
     "serieId": "Extra Strength Nitrous",
     "fechaAgregado": "2026-09-01"
@@ -1266,7 +1266,7 @@
   {
     "modelo": 159,
     "id": "monster.extra_strength_black_ice",
-    "nombre": "Monster Extra Strength Black Ice",
+    "nombre": "Extra Strength Black Ice",
     "nombreCorto": "Extra Strength Black Ice",
     "serieId": "Extra Strength Nitrous",
     "fechaAgregado": "2026-09-01"
@@ -1274,7 +1274,7 @@
   {
     "modelo": 160,
     "id": "monster.juice_monarch",
-    "nombre": "Monster Juice Monarch",
+    "nombre": "Juice Monarch",
     "nombreCorto": "Monarch",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1282,7 +1282,7 @@
   {
     "modelo": 161,
     "id": "monster.juice_aussie_lemonade",
-    "nombre": "Monster Juice Aussie Lemonade",
+    "nombre": "Juice Aussie Lemonade",
     "nombreCorto": "Aussie Lemonade",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1290,7 +1290,7 @@
   {
     "modelo": 162,
     "id": "monster.juice_khaotic",
-    "nombre": "Monster Juice Khaotic",
+    "nombre": "Juice Khaotic",
     "nombreCorto": "Khaotic",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1298,7 +1298,7 @@
   {
     "modelo": 163,
     "id": "monster.juice_ripper",
-    "nombre": "Monster Juice Ripper",
+    "nombre": "Juice Ripper",
     "nombreCorto": "Ripper",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1306,7 +1306,7 @@
   {
     "modelo": 164,
     "id": "monster.juice_mixxd_punch",
-    "nombre": "Monster Juice MIXXD Punch",
+    "nombre": "Juice MIXXD Punch",
     "nombreCorto": "MIXXD Punch",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1314,7 +1314,7 @@
   {
     "modelo": 165,
     "id": "monster.juice_bad_apple",
-    "nombre": "Monster Juice Bad Apple",
+    "nombre": "Juice Bad Apple",
     "nombreCorto": "Bad Apple",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1322,7 +1322,7 @@
   {
     "modelo": 166,
     "id": "monster.juice_rio_punch",
-    "nombre": "Monster Juice Rio Punch",
+    "nombre": "Juice Rio Punch",
     "nombreCorto": "Rio Punch",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1330,7 +1330,7 @@
   {
     "modelo": 167,
     "id": "monster.juice_viking_berry",
-    "nombre": "Monster Juice Viking Berry",
+    "nombre": "Juice Viking Berry",
     "nombreCorto": "Viking Berry",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1338,7 +1338,7 @@
   {
     "modelo": 168,
     "id": "monster.juice_strawberry_lemonade",
-    "nombre": "Monster Juice Strawberry Lemonade",
+    "nombre": "Juice Strawberry Lemonade",
     "nombreCorto": "Strawberry Lemonade",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1346,7 +1346,7 @@
   {
     "modelo": 169,
     "id": "monster.juice_voodoo_grape",
-    "nombre": "Monster Juice Voodoo Grape",
+    "nombre": "Juice Voodoo Grape",
     "nombreCorto": "Voodoo Grape",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1354,7 +1354,7 @@
   {
     "modelo": 170,
     "id": "monster.juice_khaos",
-    "nombre": "Monster Juice Khaos",
+    "nombre": "Juice Khaos",
     "nombreCorto": "Khaos",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1362,7 +1362,7 @@
   {
     "modelo": 171,
     "id": "monster.juice_khaos_2",
-    "nombre": "Monster Juice Khaos",
+    "nombre": "Juice Khaos",
     "nombreCorto": "Khaos",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1370,7 +1370,7 @@
   {
     "modelo": 172,
     "id": "monster.juice_khaos_3",
-    "nombre": "Monster Juice Khaos",
+    "nombre": "Juice Khaos",
     "nombreCorto": "Khaos",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1378,7 +1378,7 @@
   {
     "modelo": 173,
     "id": "monster.juice_ripper_2",
-    "nombre": "Monster Juice Ripper",
+    "nombre": "Juice Ripper",
     "nombreCorto": "Ripper",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1386,7 +1386,7 @@
   {
     "modelo": 174,
     "id": "monster.juice_ripper_3",
-    "nombre": "Monster Juice Ripper",
+    "nombre": "Juice Ripper",
     "nombreCorto": "Ripper",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1394,7 +1394,7 @@
   {
     "modelo": 175,
     "id": "monster.juice_mixxd_punch_2",
-    "nombre": "Monster Juice MIXXD Punch",
+    "nombre": "Juice MIXXD Punch",
     "nombreCorto": "MIXXD Punch",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1402,7 +1402,7 @@
   {
     "modelo": 176,
     "id": "monster.juice_mixxd",
-    "nombre": "Monster Juice MIXXD",
+    "nombre": "Juice MIXXD",
     "nombreCorto": "MIXXD",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1410,7 +1410,7 @@
   {
     "modelo": 177,
     "id": "monster.juice_ballers_blend",
-    "nombre": "Monster Juice Baller's Blend",
+    "nombre": "Juice Baller's Blend",
     "nombreCorto": "Baller's Blend",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1418,7 +1418,7 @@
   {
     "modelo": 178,
     "id": "monster.juice_mad_dog",
-    "nombre": "Monster Juice Mad Dog",
+    "nombre": "Juice Mad Dog",
     "nombreCorto": "Mad Dog",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1426,7 +1426,7 @@
   {
     "modelo": 179,
     "id": "monster.juice_cuba_lima",
-    "nombre": "Monster Juice Cuba-Lima",
+    "nombre": "Juice Cuba-Lima",
     "nombreCorto": "Cuba-Lima",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1434,7 +1434,7 @@
   {
     "modelo": 180,
     "id": "monster.juice_cuba_libre",
-    "nombre": "Monster Juice Cuba-Libre",
+    "nombre": "Juice Cuba-Libre",
     "nombreCorto": "Cuba-Libre",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1442,7 +1442,7 @@
   {
     "modelo": 181,
     "id": "monster.juice_m_80",
-    "nombre": "Monster Juice M-80",
+    "nombre": "Juice M-80",
     "nombreCorto": "M-80",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1450,7 +1450,7 @@
   {
     "modelo": 182,
     "id": "monster.juice_m_100_ghost",
-    "nombre": "Monster Juice M-100 Ghost",
+    "nombre": "Juice M-100 Ghost",
     "nombreCorto": "M-100 Ghost",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1458,7 +1458,7 @@
   {
     "modelo": 183,
     "id": "monster.juice_m_100_phantom",
-    "nombre": "Monster Juice M-100 Phantom",
+    "nombre": "Juice M-100 Phantom",
     "nombreCorto": "M-100 Phantom",
     "serieId": "Juice",
     "fechaAgregado": "2026-09-01"
@@ -1466,7 +1466,7 @@
   {
     "modelo": 184,
     "id": "monster.super_fuel_zero_sugar",
-    "nombre": "Monster Super Fuel Zero Sugar",
+    "nombre": "Super Fuel Zero Sugar",
     "nombreCorto": "Zero Sugar",
     "serieId": "Super Fuel",
     "fechaAgregado": "2026-09-01"
@@ -1474,7 +1474,7 @@
   {
     "modelo": 185,
     "id": "monster.super_fuel_purple_passion",
-    "nombre": "Monster Super Fuel Purple Passion",
+    "nombre": "Super Fuel Purple Passion",
     "nombreCorto": "Purple Passion",
     "serieId": "Super Fuel",
     "fechaAgregado": "2026-09-01"
@@ -1482,7 +1482,7 @@
   {
     "modelo": 186,
     "id": "monster.super_fuel_tropical_thunder",
-    "nombre": "Monster Super Fuel Tropical Thunder",
+    "nombre": "Super Fuel Tropical Thunder",
     "nombreCorto": "Tropical Thunder",
     "serieId": "Super Fuel",
     "fechaAgregado": "2026-09-01"
@@ -1490,7 +1490,7 @@
   {
     "modelo": 187,
     "id": "monster.super_fuel_blue_ice",
-    "nombre": "Monster Super Fuel Blue Ice",
+    "nombre": "Super Fuel Blue Ice",
     "nombreCorto": "Blue Ice",
     "serieId": "Super Fuel",
     "fechaAgregado": "2026-09-01"
@@ -1498,7 +1498,7 @@
   {
     "modelo": 188,
     "id": "monster.super_fuel_mean_green",
-    "nombre": "Monster Super Fuel Mean Green",
+    "nombre": "Super Fuel Mean Green",
     "nombreCorto": "Mean Green",
     "serieId": "Super Fuel",
     "fechaAgregado": "2026-09-01"
@@ -1506,7 +1506,7 @@
   {
     "modelo": 189,
     "id": "monster.super_fuel_watermelon",
-    "nombre": "Monster Super Fuel Watermelon",
+    "nombre": "Super Fuel Watermelon",
     "nombreCorto": "Watermelon",
     "serieId": "Super Fuel",
     "fechaAgregado": "2026-09-01"
@@ -1514,7 +1514,7 @@
   {
     "modelo": 190,
     "id": "monster.super_fuel_sub_zero",
-    "nombre": "Monster Super Fuel Sub Zero",
+    "nombre": "Super Fuel Sub Zero",
     "nombreCorto": "Sub Zero",
     "serieId": "Super Fuel",
     "fechaAgregado": "2026-09-01"
@@ -1522,7 +1522,7 @@
   {
     "modelo": 191,
     "id": "monster.super_fuel_red_dawg",
-    "nombre": "Monster Super Fuel Red Dawg",
+    "nombre": "Super Fuel Red Dawg",
     "nombreCorto": "Red Dawg",
     "serieId": "Super Fuel",
     "fechaAgregado": "2026-09-01"
@@ -1530,7 +1530,7 @@
   {
     "modelo": 192,
     "id": "monster.super_fuel_blue_ice_2",
-    "nombre": "Monster Super Fuel Blue Ice",
+    "nombre": "Super Fuel Blue Ice",
     "nombreCorto": "Blue Ice",
     "serieId": "Super Fuel",
     "fechaAgregado": "2026-09-01"
@@ -1538,7 +1538,7 @@
   {
     "modelo": 193,
     "id": "monster.super_fuel_blue_streak",
-    "nombre": "Monster Super Fuel Blue Streak",
+    "nombre": "Super Fuel Blue Streak",
     "nombreCorto": "Blue Streak",
     "serieId": "Super Fuel",
     "fechaAgregado": "2026-09-01"
@@ -1546,7 +1546,7 @@
   {
     "modelo": 194,
     "id": "monster.rehab_tea_lemonade_3",
-    "nombre": "Monster Rehab Tea + Lemonade",
+    "nombre": "Rehab Tea + Lemonade",
     "nombreCorto": "Tea + Lemonade",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1554,7 +1554,7 @@
   {
     "modelo": 195,
     "id": "monster.rehab_tea_lemonade_2",
-    "nombre": "Monster Rehab Tea + Lemonade",
+    "nombre": "Rehab Tea + Lemonade",
     "nombreCorto": "Tea + Lemonade",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1562,7 +1562,7 @@
   {
     "modelo": 196,
     "id": "monster.rehab_tea_lemonade",
-    "nombre": "Monster Rehab Tea + Lemonade",
+    "nombre": "Rehab Tea + Lemonade",
     "nombreCorto": "Tea + Lemonade",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1570,7 +1570,7 @@
   {
     "modelo": 197,
     "id": "monster.rehab_peach_tea",
-    "nombre": "Monster Rehab Peach Tea",
+    "nombre": "Rehab Peach Tea",
     "nombreCorto": "Peach Tea",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1578,7 +1578,7 @@
   {
     "modelo": 198,
     "id": "monster.rehab_peach_tea_2",
-    "nombre": "Monster Rehab Peach Tea",
+    "nombre": "Rehab Peach Tea",
     "nombreCorto": "Peach Tea",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1586,7 +1586,7 @@
   {
     "modelo": 199,
     "id": "monster.rehab_wild_berry_tea",
-    "nombre": "Monster Rehab Wild Berry Tea",
+    "nombre": "Rehab Wild Berry Tea",
     "nombreCorto": "Wild Berry Tea",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1594,7 +1594,7 @@
   {
     "modelo": 200,
     "id": "monster.rehab_green_tea",
-    "nombre": "Monster Rehab Green Tea",
+    "nombre": "Rehab Green Tea",
     "nombreCorto": "Green Tea",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1602,7 +1602,7 @@
   {
     "modelo": 201,
     "id": "monster.rehab_green_tea_2",
-    "nombre": "Monster Rehab Green Tea",
+    "nombre": "Rehab Green Tea",
     "nombreCorto": "Green Tea",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1610,7 +1610,7 @@
   {
     "modelo": 202,
     "id": "monster.rehab_raspberry_tea",
-    "nombre": "Monster Rehab Raspberry Tea",
+    "nombre": "Rehab Raspberry Tea",
     "nombreCorto": "Raspberry Tea",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1618,7 +1618,7 @@
   {
     "modelo": 203,
     "id": "monster.rehab_raspberry_tea_2",
-    "nombre": "Monster Rehab Raspberry Tea",
+    "nombre": "Rehab Raspberry Tea",
     "nombreCorto": "Raspberry Tea",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1626,7 +1626,7 @@
   {
     "modelo": 204,
     "id": "monster.rehab_raspberry_tea_3",
-    "nombre": "Monster Rehab Raspberry Tea",
+    "nombre": "Rehab Raspberry Tea",
     "nombreCorto": "Raspberry Tea",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1634,7 +1634,7 @@
   {
     "modelo": 205,
     "id": "monster.rehab_watermelon",
-    "nombre": "Monster Rehab Watermelon",
+    "nombre": "Rehab Watermelon",
     "nombreCorto": "Watermelon",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1642,7 +1642,7 @@
   {
     "modelo": 206,
     "id": "monster.rehab_tea_orangeade",
-    "nombre": "Monster Rehab Tea + Orangeade",
+    "nombre": "Rehab Tea + Orangeade",
     "nombreCorto": "Tea + Orangeade",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1650,7 +1650,7 @@
   {
     "modelo": 207,
     "id": "monster.rehab_tea_orangeade_2",
-    "nombre": "Monster Rehab Tea + Orangeade",
+    "nombre": "Rehab Tea + Orangeade",
     "nombreCorto": "Tea + Orangeade",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1658,7 +1658,7 @@
   {
     "modelo": 208,
     "id": "monster.rehab_tea_pink_lemonade",
-    "nombre": "Monster Rehab Tea + Pink Lemonade",
+    "nombre": "Rehab Tea + Pink Lemonade",
     "nombreCorto": "Tea + Pink Lemonade",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1666,7 +1666,7 @@
   {
     "modelo": 209,
     "id": "monster.rehab_strawberry_lemonade",
-    "nombre": "Monster Rehab Strawberry + Lemonade",
+    "nombre": "Rehab Strawberry + Lemonade",
     "nombreCorto": "Strawberry + Lemonade",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1674,7 +1674,7 @@
   {
     "modelo": 210,
     "id": "monster.rehab_protein",
-    "nombre": "Monster Rehab Protein",
+    "nombre": "Rehab Protein",
     "nombreCorto": "Protein",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1682,7 +1682,7 @@
   {
     "modelo": 211,
     "id": "monster.rehab_rojo_tea",
-    "nombre": "Monster Rehab Rojo Tea",
+    "nombre": "Rehab Rojo Tea",
     "nombreCorto": "Rojo Tea",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1690,7 +1690,7 @@
   {
     "modelo": 212,
     "id": "monster.rehab_tea_lemonade_4",
-    "nombre": "Monster Rehab Tea + Lemonade Mini",
+    "nombre": "Rehab Tea + Lemonade Mini",
     "nombreCorto": "Tea + Lemonade Mini",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1698,7 +1698,7 @@
   {
     "modelo": 213,
     "id": "monster.rehab_white_dragon_tea",
-    "nombre": "Monster Rehab White Dragon Tea",
+    "nombre": "Rehab White Dragon Tea",
     "nombreCorto": "White Dragon Tea",
     "serieId": "Rehab",
     "fechaAgregado": "2026-09-01"
@@ -1706,7 +1706,7 @@
   {
     "modelo": 214,
     "id": "monster.original.zero_sugar",
-    "nombre": "Monster Zero Sugar",
+    "nombre": "Zero Sugar",
     "nombreCorto": "Zero Sugar",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1714,7 +1714,7 @@
   {
     "modelo": 215,
     "id": "monster.original.zero_sugar_2",
-    "nombre": "Monster Zero Sugar",
+    "nombre": "Zero Sugar",
     "nombreCorto": "Zero Sugar",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1722,7 +1722,7 @@
   {
     "modelo": 216,
     "id": "monster.original.zero_sugar_3",
-    "nombre": "Monster Zero Sugar",
+    "nombre": "Zero Sugar",
     "nombreCorto": "Zero Sugar",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1730,7 +1730,7 @@
   {
     "modelo": 217,
     "id": "monster.original.strawberry_shot",
-    "nombre": "Monster Strawberry Shot",
+    "nombre": "Strawberry Shot",
     "nombreCorto": "Strawberry Shot",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1738,7 +1738,7 @@
   {
     "modelo": 218,
     "id": "monster.original.vanilla_shot",
-    "nombre": "Monster Vanilla Shot",
+    "nombre": "Vanilla Shot",
     "nombreCorto": "Vanilla Shot",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1746,7 +1746,7 @@
   {
     "modelo": 219,
     "id": "monster.original.zero_sugar_strawberry_shot",
-    "nombre": "Monster Zero Sugar Strawberry Shot",
+    "nombre": "Zero Sugar Strawberry Shot",
     "nombreCorto": "Zero Sugar Strawberry Shot",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1754,7 +1754,7 @@
   {
     "modelo": 220,
     "id": "monster.original.zero_sugar_vanilla_shot",
-    "nombre": "Monster Zero Sugar Vanilla Shot",
+    "nombre": "Zero Sugar Vanilla Shot",
     "nombreCorto": "Zero Sugar Vanilla Shot",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1762,7 +1762,7 @@
   {
     "modelo": 221,
     "id": "monster.original.electric_blue",
-    "nombre": "Monster Electric Blue",
+    "nombre": "Electric Blue",
     "nombreCorto": "Electric Blue",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1770,7 +1770,7 @@
   {
     "modelo": 222,
     "id": "monster.original.orange_dreamsicle",
-    "nombre": "Monster Orange Dreamsicle",
+    "nombre": "Orange Dreamsicle",
     "nombreCorto": "Orange Dreamsicle",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1778,7 +1778,7 @@
   {
     "modelo": 223,
     "id": "monster.original.lo_carb",
-    "nombre": "Monster Lo-Carb",
+    "nombre": "Lo-Carb",
     "nombreCorto": "Lo-Carb",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1786,7 +1786,7 @@
   {
     "modelo": 224,
     "id": "monster.original.lo_carb_2",
-    "nombre": "Monster Lo-Carb",
+    "nombre": "Lo-Carb",
     "nombreCorto": "Lo-Carb",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1794,7 +1794,7 @@
   {
     "modelo": 225,
     "id": "monster.original.lo_carb_3",
-    "nombre": "Monster Lo-Carb",
+    "nombre": "Lo-Carb",
     "nombreCorto": "Lo-Carb",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1802,7 +1802,7 @@
   {
     "modelo": 226,
     "id": "monster.original.import",
-    "nombre": "Monster Import",
+    "nombre": "Import",
     "nombreCorto": "Import",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1810,7 +1810,7 @@
   {
     "modelo": 227,
     "id": "monster.original.import_light",
-    "nombre": "Monster Import Light",
+    "nombre": "Import Light",
     "nombreCorto": "Import Light",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1818,7 +1818,7 @@
   {
     "modelo": 228,
     "id": "monster.original.assault",
-    "nombre": "Monster Assault",
+    "nombre": "Assault",
     "nombreCorto": "Assault",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1826,7 +1826,7 @@
   {
     "modelo": 229,
     "id": "monster.original.assault_2",
-    "nombre": "Monster Assault",
+    "nombre": "Assault",
     "nombreCorto": "Assault",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1834,7 +1834,7 @@
   {
     "modelo": 230,
     "id": "monster.original.assault_3",
-    "nombre": "Monster Assault",
+    "nombre": "Assault",
     "nombreCorto": "Assault",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1842,7 +1842,7 @@
   {
     "modelo": 231,
     "id": "monster.original.full_throttle",
-    "nombre": "Monster Full Throttle",
+    "nombre": "Full Throttle",
     "nombreCorto": "Full Throttle",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1850,7 +1850,7 @@
   {
     "modelo": 232,
     "id": "monster.original.absolutely_zero_mini",
-    "nombre": "Monster Absolutely Zero Mini",
+    "nombre": "Absolutely Zero Mini",
     "nombreCorto": "Absolutely Zero Mini",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1858,7 +1858,7 @@
   {
     "modelo": 233,
     "id": "monster.original.absolutely_zero_2",
-    "nombre": "Monster Absolutely Zero",
+    "nombre": "Absolutely Zero",
     "nombreCorto": "Absolutely Zero",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1866,7 +1866,7 @@
   {
     "modelo": 234,
     "id": "monster.original.absolutely_zero_3",
-    "nombre": "Monster Absolutely Zero",
+    "nombre": "Absolutely Zero",
     "nombreCorto": "Absolutely Zero",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1874,7 +1874,7 @@
   {
     "modelo": 235,
     "id": "monster.original.absolutely_zero_4",
-    "nombre": "Monster Absolutely Zero",
+    "nombre": "Absolutely Zero",
     "nombreCorto": "Absolutely Zero",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1882,7 +1882,7 @@
   {
     "modelo": 236,
     "id": "monster.original.absolutely_zero_5",
-    "nombre": "Monster Absolutely Zero",
+    "nombre": "Absolutely Zero",
     "nombreCorto": "Absolutely Zero",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1890,7 +1890,7 @@
   {
     "modelo": 237,
     "id": "monster.original.dub_edition_ballers_blend",
-    "nombre": "Monster Dub Edition Baller's Blend",
+    "nombre": "Dub Edition Baller's Blend",
     "nombreCorto": "Baller's Blend",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1898,7 +1898,7 @@
   {
     "modelo": 238,
     "id": "monster.original.dub_edition_mad_dog",
-    "nombre": "Monster Dub Edition Mad Dog",
+    "nombre": "Dub Edition Mad Dog",
     "nombreCorto": "Mad Dog",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1906,7 +1906,7 @@
   {
     "modelo": 239,
     "id": "monster.original.dub_edition",
-    "nombre": "Monster Dub Edition",
+    "nombre": "Dub Edition",
     "nombreCorto": "Dub Edition",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1914,7 +1914,7 @@
   {
     "modelo": 240,
     "id": "monster.original.dub_edition_2",
-    "nombre": "Monster Dub Edition",
+    "nombre": "Dub Edition",
     "nombreCorto": "Dub Edition",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1922,7 +1922,7 @@
   {
     "modelo": 241,
     "id": "monster.original.mule",
-    "nombre": "Monster Mule",
+    "nombre": "Mule",
     "nombreCorto": "Mule",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1930,7 +1930,7 @@
   {
     "modelo": 242,
     "id": "monster.original.gronk",
-    "nombre": "Monster Gronk",
+    "nombre": "Gronk",
     "nombreCorto": "Gronk",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1938,7 +1938,7 @@
   {
     "modelo": 243,
     "id": "monster.original.gronk_2",
-    "nombre": "Monster Gronk",
+    "nombre": "Gronk",
     "nombreCorto": "Gronk",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1946,7 +1946,7 @@
   {
     "modelo": 244,
     "id": "monster.original.fury",
-    "nombre": "Monster Fury",
+    "nombre": "Fury",
     "nombreCorto": "Fury",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1954,7 +1954,7 @@
   {
     "modelo": 245,
     "id": "monster.original.unleaded",
-    "nombre": "Monster Unleaded",
+    "nombre": "Unleaded",
     "nombreCorto": "Unleaded",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1962,7 +1962,7 @@
   {
     "modelo": 246,
     "id": "monster.original.heavy_metal",
-    "nombre": "Monster Heavy Metal",
+    "nombre": "Heavy Metal",
     "nombreCorto": "Heavy Metal",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1970,7 +1970,7 @@
   {
     "modelo": 247,
     "id": "monster.original.xg",
-    "nombre": "Monster XG",
+    "nombre": "XG",
     "nombreCorto": "XG",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1978,7 +1978,7 @@
   {
     "modelo": 248,
     "id": "monster.original.mutant_amarilla",
-    "nombre": "Monster Mutant Gold Strike",
+    "nombre": "Mutant Gold Strike",
     "nombreCorto": "Mutant Gold Strike",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1986,7 +1986,7 @@
   {
     "modelo": 249,
     "id": "monster.original.mutant_naranja",
-    "nombre": "Monster Mutant Red Dawn",
+    "nombre": "Mutant Red Dawn",
     "nombreCorto": "Mutant Red Dawn",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -1994,7 +1994,7 @@
   {
     "modelo": 250,
     "id": "monster.original.mutant_verde",
-    "nombre": "Monster Mutant Green Flavor",
+    "nombre": "Mutant Green Flavor",
     "nombreCorto": "Mutant Green Flavor",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2002,7 +2002,7 @@
   {
     "modelo": 251,
     "id": "monster.original.m3",
-    "nombre": "Monster M3",
+    "nombre": "M3",
     "nombreCorto": "M3",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2010,7 +2010,7 @@
   {
     "modelo": 252,
     "id": "monster.original.m3_2",
-    "nombre": "Monster M3",
+    "nombre": "M3",
     "nombreCorto": "M3",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2018,7 +2018,7 @@
   {
     "modelo": 253,
     "id": "monster.original.bfc",
-    "nombre": "Monster BFC",
+    "nombre": "BFC",
     "nombreCorto": "BFC",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2026,7 +2026,7 @@
   {
     "modelo": 254,
     "id": "monster.original.bfc_lo_carb",
-    "nombre": "Monster BFC Lo-Carb",
+    "nombre": "BFC Lo-Carb",
     "nombreCorto": "BFC Lo-Carb",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2034,7 +2034,7 @@
   {
     "modelo": 255,
     "id": "monster.original.m",
-    "nombre": "Monster M",
+    "nombre": "M",
     "nombreCorto": "M",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2042,7 +2042,7 @@
   {
     "modelo": 256,
     "id": "monster.original.mega",
-    "nombre": "Monster Mega",
+    "nombre": "Mega",
     "nombreCorto": "Mega",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2050,7 +2050,7 @@
   {
     "modelo": 257,
     "id": "monster.original.xxl",
-    "nombre": "Monster XXL",
+    "nombre": "XXL",
     "nombreCorto": "XXL",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2058,7 +2058,7 @@
   {
     "modelo": 258,
     "id": "monster.original.xxl_lo_carb",
-    "nombre": "Monster XXL Lo-Carb",
+    "nombre": "XXL Lo-Carb",
     "nombreCorto": "XXL Lo-Carb",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2066,7 +2066,7 @@
   {
     "modelo": 259,
     "id": "monster.original.uber_monster",
-    "nombre": "Monster Uber Monster",
+    "nombre": "Uber Monster",
     "nombreCorto": "Uber Monster",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2074,7 +2074,7 @@
   {
     "modelo": 260,
     "id": "monster.original.uber_monster_2",
-    "nombre": "Monster Uber Monster",
+    "nombre": "Uber Monster",
     "nombreCorto": "Uber Monster",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2082,7 +2082,7 @@
   {
     "modelo": 261,
     "id": "monster.original.mutant_super_soda_red_dawn",
-    "nombre": "Monster Mutant Super Soda Red Dawn",
+    "nombre": "Mutant Super Soda Red Dawn",
     "nombreCorto": "Mutant Super Soda Red Dawn",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2090,7 +2090,7 @@
   {
     "modelo": 262,
     "id": "monster.original.mutant_super_soda_white_lightning",
-    "nombre": "Monster Mutant Super Soda White Lightning",
+    "nombre": "Mutant Super Soda White Lightning",
     "nombreCorto": "Mutant Super Soda White Lightning",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2098,7 +2098,7 @@
   {
     "modelo": 263,
     "id": "monster.original.mutant_super_soda_green_flavor",
-    "nombre": "Monster Mutant Super Soda Green Flavor",
+    "nombre": "Mutant Super Soda Green Flavor",
     "nombreCorto": "Mutant Super Soda Green Flavor",
     "serieId": "Original",
     "fechaAgregado": "2026-09-01"
@@ -2106,7 +2106,7 @@
   {
     "modelo": 264,
     "id": "monster.original.mutant_green_flavor",
-    "nombre": "Monster Mutant Green Flavor",
+    "nombre": "Mutant Green Flavor",
     "nombreCorto": "Mutant Green Flavor",
     "serieId": "Original",
     "fechaAgregado": "2026-09-03"
@@ -2114,7 +2114,7 @@
   {
     "modelo": 265,
     "id": "monster.original.mutant_red_dawn",
-    "nombre": "Monster Mutant Red Dawn",
+    "nombre": "Mutant Red Dawn",
     "nombreCorto": "Mutant Red Dawn",
     "serieId": "Original",
     "fechaAgregado": "2026-09-03"
@@ -2122,7 +2122,7 @@
   {
     "modelo": 266,
     "id": "monster.original.mutant_gold_strike",
-    "nombre": "Monster Mutant Gold Strike",
+    "nombre": "Mutant Gold Strike",
     "nombreCorto": "Mutant Gold Strike",
     "serieId": "Original",
     "fechaAgregado": "2026-09-03"
@@ -2130,7 +2130,7 @@
   {
     "modelo": 267,
     "id": "monster.x_presso.midnite",
-    "nombre": "Monster X-presso Midnite",
+    "nombre": "X-presso Midnite",
     "nombreCorto": "Midnite",
     "serieId": "X-presso",
     "fechaAgregado": "2026-09-03"
@@ -2138,7 +2138,7 @@
   {
     "modelo": 268,
     "id": "monster.x_presso.hammer_1",
-    "nombre": "Monster X-presso Hammer",
+    "nombre": "X-presso Hammer",
     "nombreCorto": "Hammer 1",
     "serieId": "X-presso",
     "fechaAgregado": "2026-09-03"
@@ -2146,7 +2146,7 @@
   {
     "modelo": 269,
     "id": "monster.x_presso.hammer_2",
-    "nombre": "Monster X-presso Hammer",
+    "nombre": "X-presso Hammer",
     "nombreCorto": "Hammer 2",
     "serieId": "X-presso",
     "fechaAgregado": "2026-09-03"
@@ -2154,7 +2154,7 @@
   {
     "modelo": 270,
     "id": "monster.x_presso.hammer_3",
-    "nombre": "Monster X-presso Hammer",
+    "nombre": "X-presso Hammer",
     "nombreCorto": "Hammer 3",
     "serieId": "X-presso",
     "fechaAgregado": "2026-09-03"
@@ -2162,7 +2162,7 @@
   {
     "modelo": 271,
     "id": "monster.x_presso.hammer_4",
-    "nombre": "Monster X-presso Hammer",
+    "nombre": "X-presso Hammer",
     "nombreCorto": "Hammer 4",
     "serieId": "X-presso",
     "fechaAgregado": "2026-09-03"
@@ -2170,7 +2170,7 @@
   {
     "modelo": 272,
     "id": "monster.x_presso.hammer_5",
-    "nombre": "Monster X-presso Hammer",
+    "nombre": "X-presso Hammer",
     "nombreCorto": "Hammer 5",
     "serieId": "X-presso",
     "fechaAgregado": "2026-09-03"
@@ -2178,7 +2178,7 @@
   {
     "modelo": 273,
     "id": "monster.x_presso.hammer_6",
-    "nombre": "Monster X-presso Hammer",
+    "nombre": "X-presso Hammer",
     "nombreCorto": "Hammer 6",
     "serieId": "X-presso",
     "fechaAgregado": "2026-09-03"
@@ -2578,64 +2578,64 @@
   {
     "modelo": 323,
     "id": "monster.edicion_especial.og_bomb_squad_experience_rugby",
-    "nombre": "OG Bomb Squad experience rugby",
-    "nombreCorto": "OG Bomb Squad experience rugby",
+    "nombre": "OG Bomb Squad Experience Rugby Vincent Koch",
+    "nombreCorto": "OG Bomb Squad Experience Rugby Vincent Koch",
     "serieId": "Edicion especial",
     "fechaAgregado": "2026-09-12"
   },
   {
     "modelo": 324,
     "id": "monster.edicion_especial.og_bomb_squad_experience_rugby_2",
-    "nombre": "OG Bomb Squad experience rugby 2",
-    "nombreCorto": "OG Bomb Squad experience rugby 2",
+    "nombre": "OG Bomb Squad Experience Rugby Kwagga Smith",
+    "nombreCorto": "OG Bomb Squad Experience Rugby Kwagga Smith",
     "serieId": "Edicion especial",
     "fechaAgregado": "2026-09-12"
   },
   {
     "modelo": 325,
     "id": "monster.edicion_especial.og_bomb_squad_experience_rugby_3",
-    "nombre": "OG Bomb Squad experience rugby 3",
-    "nombreCorto": "OG Bomb Squad experience rugby 3",
+    "nombre": "OG Bomb Squad Experience Rugby Willie le Roux",
+    "nombreCorto": "OG Bomb Squad Experience Rugby Willie le Roux",
     "serieId": "Edicion especial",
     "fechaAgregado": "2026-09-12"
   },
   {
     "modelo": 326,
     "id": "monster.edicion_especial.og_bomb_squad_experience_rugby_4",
-    "nombre": "OG Bomb Squad experience rugby 4",
-    "nombreCorto": "OG Bomb Squad experience rugby 4",
+    "nombre": "OG Bomb Squad Experience Rugby Franco Mostert",
+    "nombreCorto": "OG Bomb Squad Experience Rugby Franco Mostert",
     "serieId": "Edicion especial",
     "fechaAgregado": "2026-09-12"
   },
   {
     "modelo": 327,
     "id": "monster.edicion_especial.og_bomb_squad_experience_rugby_5",
-    "nombre": "OG Bomb Squad experience rugby 5",
-    "nombreCorto": "OG Bomb Squad experience rugby 5",
+    "nombre": "OG Bomb Squad Experience Rugby RG Snyman",
+    "nombreCorto": "OG Bomb Squad Experience Rugby RG Snyman",
     "serieId": "Edicion especial",
     "fechaAgregado": "2026-09-12"
   },
   {
     "modelo": 328,
     "id": "monster.edicion_especial.og_bomb_squad_experience_rugby_6",
-    "nombre": "OG Bomb Squad experience rugby 6",
-    "nombreCorto": "OG Bomb Squad experience rugby 6",
+    "nombre": "OG Bomb Squad Experience Rugby Cobus du Jardin",
+    "nombreCorto": "OG Bomb Squad Experience Rugby Cobus du Jardin",
     "serieId": "Edicion especial",
     "fechaAgregado": "2026-09-12"
   },
   {
     "modelo": 329,
     "id": "monster.edicion_especial.og_bomb_squad_experience_rugby_7",
-    "nombre": "OG Bomb Squad experience rugby 7",
-    "nombreCorto": "OG Bomb Squad experience rugby 7",
+    "nombre": "OG Bomb Squad Experience Rugby Ox Nché",
+    "nombreCorto": "OG Bomb Squad Experience Rugby Ox Nché",
     "serieId": "Edicion especial",
     "fechaAgregado": "2026-09-12"
   },
   {
     "modelo": 330,
     "id": "monster.edicion_especial.og_bomb_squad_experience_rugby_8",
-    "nombre": "OG Bomb Squad experience rugby 8",
-    "nombreCorto": "OG Bomb Squad experience rugby 8",
+    "nombre": "OG Bomb Squad Experience Rugby Malcolm Marx",
+    "nombreCorto": "OG Bomb Squad Experience Rugby Malcolm Marx",
     "serieId": "Edicion especial",
     "fechaAgregado": "2026-09-12"
   },
@@ -2978,7 +2978,7 @@
   {
   "modelo": 373,
   "id": "monster.original.mega_og",
-  "nombre": "Monster Mega OG",
+  "nombre": "Mega OG",
   "nombreCorto": "Mega OG",
   "serieId": "Original",
   "fechaAgregado": "2026-09-28"
@@ -2986,7 +2986,7 @@
 {
   "modelo": 374,
   "id": "monster.ultra.mega_ultra_zero",
-  "nombre": "Monster Mega Ultra Zero",
+  "nombre": "Mega Ultra Zero",
   "nombreCorto": "Mega Ultra Zero",
   "serieId": "Ultra",
   "fechaAgregado": "2026-09-28"
@@ -2994,7 +2994,7 @@
 {
   "modelo": 375,
   "id": "monster.original.og_export",
-  "nombre": "Monster OG Export",
+  "nombre": "OG Export",
   "nombreCorto": "OG Export",
   "serieId": "Original",
   "fechaAgregado": "2026-10-03"
@@ -3002,7 +3002,7 @@
 {
   "modelo": 376,
   "id": "monster.original.mega_og_zero_sugar",
-  "nombre": "Monster Mega OG Zero Sugar",
+  "nombre": "Mega OG Zero Sugar",
   "nombreCorto": "Mega OG Zero Sugar",
   "serieId": "Original",
   "fechaAgregado": "2026-10-03"
@@ -3010,7 +3010,7 @@
 {
   "modelo": 377,
   "id": "monster.original.og_heavy_metal",
-  "nombre": "Monster OG Heavy Metal",
+  "nombre": "OG Heavy Metal",
   "nombreCorto": "OG Heavy Metal",
   "serieId": "Original",
   "fechaAgregado": "2026-10-03"
@@ -3018,7 +3018,7 @@
 {
   "modelo": 378,
   "id": "monster.original.og_taurine_drink",
-  "nombre": "Monster OG Taurine Drink",
+  "nombre": "OG Taurine Drink",
   "nombreCorto": "OG Taurine Drink",
   "serieId": "Original",
   "fechaAgregado": "2026-10-03"
@@ -3026,7 +3026,7 @@
 {
   "modelo": 379,
   "id": "monster.original.lo_carb_mega",
-  "nombre": "Monster Lo-Carb Mega",
+  "nombre": "Lo-Carb Mega",
   "nombreCorto": "Lo-Carb Mega",
   "serieId": "Original",
   "fechaAgregado": "2026-10-03"
@@ -3034,7 +3034,7 @@
 {
   "modelo": 380,
   "id": "monster.juice.mega_mango_loco",
-  "nombre": "Monster Mega Mango Loco",
+  "nombre": "Mega Mango Loco",
   "nombreCorto": "Mega Mango Loco",
   "serieId": "Juice",
   "fechaAgregado": "2026-10-03"
@@ -3042,7 +3042,7 @@
 {
   "modelo": 381,
   "id": "monster.java.mean_bean_old",
-  "nombre": "Monster Mean Bean Old",
+  "nombre": "Mean Bean Old",
   "nombreCorto": "Mean Bean Old",
   "serieId": "Java",
   "fechaAgregado": "2026-10-03"
@@ -3050,7 +3050,7 @@
 {
   "modelo": 382,
   "id": "monster.java.loca_moca_old",
-  "nombre": "Monster Loca Moca Old",
+  "nombre": "Loca Moca Old",
   "nombreCorto": "Loca Moca Old",
   "serieId": "Java",
   "fechaAgregado": "2026-10-03"
@@ -3058,7 +3058,7 @@
 {
   "modelo": 383,
   "id": "monster.java.vanilla_light_old",
-  "nombre": "Monster Vanilla Light Old",
+  "nombre": "Vanilla Light Old",
   "nombreCorto": "Vanilla Light Old",
   "serieId": "Java",
   "fechaAgregado": "2026-10-03"
@@ -3066,9 +3066,161 @@
 {
   "modelo": 384,
   "id": "monster.original.monster_lo_cal",
-  "nombre": "Monster Lo-Cal",
+  "nombre": "Lo-Cal",
   "nombreCorto": "Lo-Cal",
   "serieId": "Original",
   "fechaAgregado": "2026-10-03"
+},
+{
+  "modelo": 385,
+  "id": "monster.original.og_black",
+  "nombre": "OG Black",
+  "nombreCorto": "OG Black",
+  "serieId": "Original",
+  "fechaAgregado": "2026-12-21"
+},
+{
+  "modelo": 386,
+  "id": "monster.ultra_zero_black",
+  "nombre": "Ultra Zero Black",
+  "nombreCorto": "Ultra Zero Black",
+  "serieId": "Ultra",
+  "fechaAgregado": "2026-12-21"
+},
+{
+  "modelo": 387,
+  "id": "monster.edicion_especial.vr46_the_doctor_black",
+  "nombre": "VR46 / The Doctor Black",
+  "nombreCorto": "VR46 / The Doctor Black",
+  "serieId": "Edicion especial",
+  "fechaAgregado": "2026-12-21"
+},
+{
+  "modelo": 388,
+  "id": "monster.mango_loco_black",
+  "nombre": "Mango Loco Black",
+  "nombreCorto": "Mango Loco Black",
+  "serieId": "Juice",
+  "fechaAgregado": "2026-12-21"
+},
+{
+  "modelo": 389,
+  "id": "monster.juice_monarch_mega",
+  "nombre": "Juice Monarch Mega",
+  "nombreCorto": "Juice Monarch Mega",
+  "serieId": "Juice",
+  "fechaAgregado": "2026-12-21"
+},
+{
+  "modelo": 390,
+  "id": "monster.original.og_botella_japonesa",
+  "nombre": "OG Botella Japonesa",
+  "nombreCorto": "OG Botella Japonesa",
+  "serieId": "Original",
+  "fechaAgregado": "2026-12-24"
+},
+{
+  "modelo": 391,
+  "id": "monster.juice.pipeline_punch_botella_japonesa",
+  "nombre": "Pipeline Punch Botella Japonesa",
+  "nombreCorto": "Pipeline Punch Botella Japonesa",
+  "serieId": "Juice",
+  "fechaAgregado": "2026-12-24"
+},
+{
+  "modelo": 392,
+  "id": "monster.edicion_especial.gronk",
+  "nombre": "Gronk",
+  "nombreCorto": "Gronk",
+  "serieId": "Edicion especial",
+  "fechaAgregado": "2026-12-26"
+},
+{
+  "modelo": 393,
+  "id": "monster.rehab_watermelon_2",
+  "nombre": "Rehab Watermelon",
+  "nombreCorto": "Rehab Watermelon",
+  "serieId": "Rehab",
+  "fechaAgregado": "2026-12-26"
+},
+{
+  "modelo": 394,
+  "id": "monster.original_2",
+  "nombre": "Original",
+  "nombreCorto": "Original",
+  "serieId": "Original",
+  "fechaAgregado": "2026-12-26"
+},
+{
+  "modelo": 395,
+  "id": "monster.ultra_citra",
+  "nombre": "Ultra Citra",
+  "nombreCorto": "Ultra Citra",
+  "serieId": "Ultra",
+  "fechaAgregado": "2026-12-26"
+},
+{
+  "modelo": 396,
+  "id": "monster.juice_aussie_lemonade_2",
+  "nombre": "Juice Aussie Lemonade",
+  "nombreCorto": "Juice Aussie Lemonade",
+  "serieId": "Juice",
+  "fechaAgregado": "2026-12-26"
+},
+{
+  "modelo": 397,
+  "id": "monster.juice_papillon",
+  "nombre": "Juice Papillon",
+  "nombreCorto": "Juice Papillon",
+  "serieId": "Juice",
+  "fechaAgregado": "2026-12-26"
+},
+{
+  "modelo": 398,
+  "id": "monster.ultra_zero_2",
+  "nombre": "Ultra Zero",
+  "nombreCorto": "Ultra Zero",
+  "serieId": "Ultra",
+  "fechaAgregado": "2026-12-26"
+},
+{
+  "modelo": 399,
+  "id": "monster.original.zero_sugar_4",
+  "nombre": "Zero Sugar",
+  "nombreCorto": "Zero Sugar",
+  "serieId": "Original",
+  "fechaAgregado": "2026-12-26"
+},
+{
+  "modelo": 400,
+  "id": "monster.ultra_strawberry_dreams_2",
+  "nombre": "Ultra Strawberry Dreams",
+  "nombreCorto": "Ultra Strawberry Dreams",
+  "serieId": "Ultra",
+  "fechaAgregado": "2026-12-26"
+},
+{
+  "modelo": 401,
+  "id": "monster.pipeline_punch_2",
+  "nombre": "Pipeline Punch",
+  "nombreCorto": "Pipeline Punch",
+  "serieId": "Juice",
+  "fechaAgregado": "2026-12-26"
+},
+{
+  "modelo": 402,
+  "id": "monster.ultra_sunrise_2",
+  "nombre": "Ultra Sunrise",
+  "nombreCorto": "Ultra Sunrise",
+  "serieId": "Ultra",
+  "fechaAgregado": "2026-12-26"
+},
+{
+  "modelo": 403,
+  "id": "monster.ultra_fantasy_ruby_red_2",
+  "nombre": "Ultra Fantasy Ruby Red",
+  "nombreCorto": "Ultra Fantasy Ruby Red",
+  "serieId": "Ultra",
+  "fechaAgregado": "2026-12-26"
 }
 ]

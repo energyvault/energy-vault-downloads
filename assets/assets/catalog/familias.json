@@ -1,0 +1,536 @@
+{
+  "series": [
+    {"id": "original_edicion_especial", "nombre": "Original - Edicion Especial", "colorValue": 4280361248, "orden": 24},
+    {"id": "juice_edicion_especial", "nombre": "Juice - Edicion Especial", "colorValue": 4294901760, "orden": 25},
+    {"id": "ultra_edicion_especial", "nombre": "Ultra - Edicion Especial", "colorValue": 4292401368, "orden": 26},
+    {"id": "beast_tea", "nombre": "Beast Tea", "colorValue": 4292125719, "orden": 27},
+    {"id": "nitrous", "nombre": "Nitrous", "colorValue": 4294930499, "orden": 28},
+    {"id": "mutant", "nombre": "Mutant", "colorValue": 4288585374, "orden": 29}
+  ],
+  "nuevas": [
+    {"modelo": 404, "id": "monster.edicion_especial.az_call_of_duty_ghost", "nombre": "AZ Call of Duty Ghost", "nombreCorto": "AZ Ghost", "serieId": "Original - Edicion Especial", "fechaAgregado": "2026-12-26", "imagenDe": "monster.edicion_especial.og_az_call_of_duty_ghost"},
+    {"modelo": 405, "id": "monster.edicion_especial.rp_call_of_duty_infinite_warfare", "nombre": "RP Call of Duty Infinite Warfare", "nombreCorto": "RP Infinite Warfare", "serieId": "Juice - Edicion Especial", "fechaAgregado": "2026-12-26", "imagenDe": "monster.edicion_especial.og_az_rp_az_call_of_duty_infinite_warfare"},
+    {"modelo": 406, "id": "monster.edicion_especial.az_call_of_duty_infinite_warfare", "nombre": "AZ Call of Duty Infinite Warfare", "nombreCorto": "AZ Infinite Warfare", "serieId": "Original - Edicion Especial", "fechaAgregado": "2026-12-26", "imagenDe": "monster.edicion_especial.og_az_rp_az_call_of_duty_infinite_warfare"},
+    {"modelo": 407, "id": "monster.edicion_especial.lc_battlefield", "nombre": "LC Battlefield", "nombreCorto": "LC Battlefield", "serieId": "Original - Edicion Especial", "fechaAgregado": "2026-12-26", "imagenDe": "monster.edicion_especial.og_lc_az_battlefield"},
+    {"modelo": 408, "id": "monster.edicion_especial.az_battlefield", "nombre": "AZ Battlefield", "nombreCorto": "AZ Battlefield", "serieId": "Original - Edicion Especial", "fechaAgregado": "2026-12-26", "imagenDe": "monster.edicion_especial.og_lc_az_battlefield"}
+  ],
+  "seriePorLata": {
+    "monster.edicion_especial.og_call_of_duty_warzone_mobile": "Original - Edicion Especial",
+    "monster.edicion_especial.uz_call_of_duty_warzone_mobile": "Ultra - Edicion Especial",
+    "monster.edicion_especial.ml_call_of_duty_warzone_mobile": "Juice - Edicion Especial",
+    "monster.edicion_especial.as_call_of_duty_modern_warfare_ii": "Original - Edicion Especial",
+    "monster.edicion_especial.og_call_of_duty_modern_warfare_iv": "Original - Edicion Especial",
+    "monster.edicion_especial.ml_call_of_duty_modern_warfare_iv": "Juice - Edicion Especial",
+    "monster.edicion_especial.uz_call_of_duty_modern_warfare_iv": "Ultra - Edicion Especial",
+    "monster.edicion_especial.og_az_call_of_duty_ghost": "Original - Edicion Especial",
+    "monster.edicion_especial.og_call_of_duty_ghost": "Original - Edicion Especial",
+    "monster.edicion_especial.lc_call_of_duty_ghost": "Original - Edicion Especial",
+    "monster.edicion_especial.uz_call_of_duty_modern_warfare_iii": "Ultra - Edicion Especial",
+    "monster.edicion_especial.ml_call_of_duty_modern_warfare_iii": "Juice - Edicion Especial",
+    "monster.edicion_especial.og_call_of_duty_modern_warfare_iii": "Original - Edicion Especial",
+    "monster.edicion_especial.og_az_rp_az_call_of_duty_infinite_warfare": "Original - Edicion Especial",
+    "monster.edicion_especial.az_call_of_duty_advanced_warfare": "Original - Edicion Especial",
+    "monster.edicion_especial.og_call_of_duty_advanced_warfare": "Original - Edicion Especial",
+    "monster.edicion_especial.og_lc_az_battlefield": "Original - Edicion Especial",
+    "monster.edicion_especial.og_mega_battlefield": "Original - Edicion Especial",
+    "monster.edicion_especial.lc_halo": "Original - Edicion Especial",
+    "monster.edicion_especial.og_halo_2": "Original - Edicion Especial",
+    "monster.edicion_especial.uz_halo_3": "Ultra - Edicion Especial",
+    "monster.edicion_especial.og_assassins_creed": "Original - Edicion Especial",
+    "monster.edicion_especial.og_assassins_creed_2": "Original - Edicion Especial",
+    "monster.edicion_especial.rp_assassins_creed_3": "Juice - Edicion Especial",
+    "monster.edicion_especial.az_assassins_creed_4": "Original - Edicion Especial",
+    "monster.edicion_especial.og_pubg_mobile": "Original - Edicion Especial",
+    "monster.edicion_especial.og_pubg_mobile_2": "Original - Edicion Especial",
+    "monster.edicion_especial.og_free_team_gear": "Original - Edicion Especial",
+    "monster.edicion_especial.lando_norris_zero_sugar_gold": "Original - Edicion Especial",
+    "monster.edicion_especial.vr46_the_doctor": "Original - Edicion Especial",
+    "monster.edicion_especial.vr46_the_doctor_2": "Original - Edicion Especial",
+    "monster.edicion_especial.lewis_hamilton_zero_sugar": "Original - Edicion Especial",
+    "monster.edicion_especial.lando_norris_zero_sugar": "Original - Edicion Especial",
+    "monster.edicion_especial.full_throttle": "Original - Edicion Especial",
+    "monster.edicion_especial.top_speed": "Original - Edicion Especial",
+    "monster.edicion_especial.og_oscar_piastri": "Original - Edicion Especial",
+    "monster.edicion_especial.og_x4_lewis_hamilton": "Original - Edicion Especial",
+    "monster.edicion_especial.og_x5_lewis_hamilton": "Original - Edicion Especial",
+    "monster.edicion_especial.lewis_hamilton_zero_sugar_tres_stars": "Original - Edicion Especial",
+    "monster.edicion_especial.lewis_hamilton_zero_sugar_cinco_stars": "Original - Edicion Especial",
+    "monster.edicion_especial.lewis_hamilton_zero_sugar_seis_stars": "Original - Edicion Especial",
+    "monster.edicion_especial.og_ricky_carmichael": "Original - Edicion Especial",
+    "monster.edicion_especial.og_ryan_villipoto": "Original - Edicion Especial",
+    "monster.edicion_especial.og_dick_kramer": "Original - Edicion Especial",
+    "monster.edicion_especial.lc_dick_kramer": "Original - Edicion Especial",
+    "monster.edicion_especial.og_dick_kramer_2": "Original - Edicion Especial",
+    "monster.edicion_especial.og_jdub_jamie_whincup": "Original - Edicion Especial",
+    "monster.edicion_especial.og_ken_block": "Original - Edicion Especial",
+    "monster.edicion_especial.og_ken_block_2": "Original - Edicion Especial",
+    "monster.edicion_especial.og_bomb_squad_experience_rugby": "Original - Edicion Especial",
+    "monster.edicion_especial.og_bomb_squad_experience_rugby_2": "Original - Edicion Especial",
+    "monster.edicion_especial.og_bomb_squad_experience_rugby_3": "Original - Edicion Especial",
+    "monster.edicion_especial.og_bomb_squad_experience_rugby_4": "Original - Edicion Especial",
+    "monster.edicion_especial.og_bomb_squad_experience_rugby_5": "Original - Edicion Especial",
+    "monster.edicion_especial.og_bomb_squad_experience_rugby_6": "Original - Edicion Especial",
+    "monster.edicion_especial.og_bomb_squad_experience_rugby_7": "Original - Edicion Especial",
+    "monster.edicion_especial.og_bomb_squad_experience_rugby_8": "Original - Edicion Especial",
+    "monster.edicion_especial.og_unlock_the_vault": "Original - Edicion Especial",
+    "monster.edicion_especial.lc_unlock_the_vault": "Original - Edicion Especial",
+    "monster.edicion_especial.og_slash_can": "Original - Edicion Especial",
+    "monster.edicion_especial.og_exclusivos_articulos_team": "Original - Edicion Especial",
+    "monster.edicion_especial.lc_apex_legends": "Original - Edicion Especial",
+    "monster.edicion_especial.lc_apex_legends_2": "Original - Edicion Especial",
+    "monster.edicion_especial.lc_apex_legends_3": "Original - Edicion Especial",
+    "monster.edicion_especial.lc_apex_legends_4": "Original - Edicion Especial",
+    "monster.edicion_especial.uz_apex_legends": "Ultra - Edicion Especial",
+    "monster.edicion_especial.uz_apex_legends_2": "Ultra - Edicion Especial",
+    "monster.edicion_especial.uz_apex_legends_3": "Ultra - Edicion Especial",
+    "monster.edicion_especial.uz_apex_legends_4": "Ultra - Edicion Especial",
+    "monster.edicion_especial.og_apex_legends": "Original - Edicion Especial",
+    "monster.edicion_especial.og_apex_legends_2": "Original - Edicion Especial",
+    "monster.edicion_especial.og_apex_legends_3": "Original - Edicion Especial",
+    "monster.edicion_especial.as_apex_legends": "Original - Edicion Especial",
+    "monster.edicion_especial.as_apex_legends_2": "Original - Edicion Especial",
+    "monster.edicion_especial.og_call_of_duty_black_ops_vii": "Original - Edicion Especial",
+    "monster.edicion_especial.uz_call_of_duty_black_ops_vii": "Ultra - Edicion Especial",
+    "monster.edicion_especial.ml_call_of_duty_black_ops_vii": "Juice - Edicion Especial",
+    "monster.edicion_especial.og_call_of_duty_black_ops_vi": "Original - Edicion Especial",
+    "monster.edicion_especial.uz_call_of_duty_black_ops_vi": "Ultra - Edicion Especial",
+    "monster.edicion_especial.ml_call_of_duty_black_ops_vi": "Juice - Edicion Especial",
+    "monster.edicion_especial.og_call_of_duty_black_ops_iv": "Original - Edicion Especial",
+    "monster.edicion_especial.og_call_of_duty_black_ops_iv_2": "Original - Edicion Especial",
+    "monster.edicion_especial.og_call_of_duty_black_ops_iii": "Original - Edicion Especial",
+    "monster.edicion_especial.og_james_courtney": "Original - Edicion Especial",
+    "monster.edicion_especial.uz_honor_of_kings": "Ultra - Edicion Especial",
+    "monster.edicion_especial.og_win_rashid_khan": "Original - Edicion Especial",
+    "monster.edicion_especial.og_alexander_radulov": "Original - Edicion Especial",
+    "monster.edicion_especial.og_nico_hischier": "Original - Edicion Especial",
+    "monster.edicion_especial.uz_kontra_k": "Ultra - Edicion Especial",
+    "monster.edicion_especial.uz_tear_into_festival_season": "Ultra - Edicion Especial",
+    "monster.edicion_especial.og_tear_into_festival_season": "Original - Edicion Especial",
+    "monster.edicion_especial.lc_tear_into_festival_season": "Original - Edicion Especial",
+    "monster.edicion_especial.og_hardik_pandya": "Original - Edicion Especial",
+    "monster.edicion_especial.og_hardik_pandya_2": "Original - Edicion Especial",
+    "monster.edicion_especial.og_rema_x_fireboy_the_geng": "Original - Edicion Especial",
+    "monster.edicion_especial.og_ayumu_hirano": "Original - Edicion Especial",
+    "monster.edicion_especial.uz_ayumu_hirano": "Ultra - Edicion Especial",
+    "monster.edicion_especial.og_anna_tsuchiya": "Original - Edicion Especial",
+    "monster.edicion_especial.og_win_a_mustang_rtr": "Original - Edicion Especial",
+    "monster.edicion_especial.vr46_the_doctor_black": "Original - Edicion Especial",
+    "monster.edicion_especial.gronk": "Original - Edicion Especial",
+    "monster.beast_tea_original": "Beast Tea",
+    "monster.beast_tea_tea_lemonade": "Beast Tea",
+    "monster.beast_tea_tea_lemonade_2": "Beast Tea",
+    "monster.beast_tea_original_2": "Beast Tea",
+    "monster.nitrous_super_dry": "Nitrous",
+    "monster.nitrous_killer_b": "Nitrous",
+    "monster.nitrous_anti_gravity": "Nitrous",
+    "monster.cafe_300_french_vanilla": "Java",
+    "monster.cafe_300_mocha": "Java",
+    "monster.original.gronk": "Original - Edicion Especial",
+    "monster.original.gronk_2": "Original - Edicion Especial",
+    "monster.original.full_throttle": "Original - Edicion Especial",
+    "monster.original.mutant_amarilla": "Mutant",
+    "monster.original.mutant_naranja": "Mutant",
+    "monster.original.mutant_verde": "Mutant",
+    "monster.original.mutant_super_soda_red_dawn": "Mutant",
+    "monster.original.mutant_super_soda_white_lightning": "Mutant",
+    "monster.original.mutant_super_soda_green_flavor": "Mutant",
+    "monster.original.mutant_green_flavor": "Mutant",
+    "monster.original.mutant_red_dawn": "Mutant",
+    "monster.original.mutant_gold_strike": "Mutant"
+  },
+  "familias": [
+    {"nombre": "Original", "latas": [
+      "monster.original",
+      "monster.original.mega",
+      "monster.original.xxl",
+      "monster.edicion_especial.og_call_of_duty_warzone_mobile",
+      "monster.edicion_especial.og_call_of_duty_modern_warfare_iv",
+      "monster.edicion_especial.og_az_call_of_duty_ghost",
+      "monster.edicion_especial.og_call_of_duty_ghost",
+      "monster.edicion_especial.og_call_of_duty_modern_warfare_iii",
+      "monster.edicion_especial.og_az_rp_az_call_of_duty_infinite_warfare",
+      "monster.edicion_especial.og_call_of_duty_advanced_warfare",
+      "monster.edicion_especial.og_lc_az_battlefield",
+      "monster.edicion_especial.og_mega_battlefield",
+      "monster.edicion_especial.og_halo_2",
+      "monster.edicion_especial.og_assassins_creed",
+      "monster.edicion_especial.og_assassins_creed_2",
+      "monster.edicion_especial.og_pubg_mobile",
+      "monster.edicion_especial.og_pubg_mobile_2",
+      "monster.edicion_especial.og_free_team_gear",
+      "monster.edicion_especial.og_oscar_piastri",
+      "monster.edicion_especial.og_x4_lewis_hamilton",
+      "monster.edicion_especial.og_x5_lewis_hamilton",
+      "monster.edicion_especial.og_ricky_carmichael",
+      "monster.edicion_especial.og_ryan_villipoto",
+      "monster.edicion_especial.og_dick_kramer",
+      "monster.edicion_especial.og_dick_kramer_2",
+      "monster.edicion_especial.og_jdub_jamie_whincup",
+      "monster.edicion_especial.og_ken_block",
+      "monster.edicion_especial.og_ken_block_2",
+      "monster.edicion_especial.og_bomb_squad_experience_rugby",
+      "monster.edicion_especial.og_bomb_squad_experience_rugby_2",
+      "monster.edicion_especial.og_bomb_squad_experience_rugby_3",
+      "monster.edicion_especial.og_bomb_squad_experience_rugby_4",
+      "monster.edicion_especial.og_bomb_squad_experience_rugby_5",
+      "monster.edicion_especial.og_bomb_squad_experience_rugby_6",
+      "monster.edicion_especial.og_bomb_squad_experience_rugby_7",
+      "monster.edicion_especial.og_bomb_squad_experience_rugby_8",
+      "monster.edicion_especial.og_unlock_the_vault",
+      "monster.edicion_especial.og_slash_can",
+      "monster.edicion_especial.og_exclusivos_articulos_team",
+      "monster.edicion_especial.og_apex_legends",
+      "monster.edicion_especial.og_apex_legends_2",
+      "monster.edicion_especial.og_apex_legends_3",
+      "monster.edicion_especial.og_call_of_duty_black_ops_vii",
+      "monster.edicion_especial.og_call_of_duty_black_ops_vi",
+      "monster.edicion_especial.og_call_of_duty_black_ops_iv",
+      "monster.edicion_especial.og_call_of_duty_black_ops_iv_2",
+      "monster.edicion_especial.og_call_of_duty_black_ops_iii",
+      "monster.edicion_especial.og_james_courtney",
+      "monster.edicion_especial.og_win_rashid_khan",
+      "monster.edicion_especial.og_alexander_radulov",
+      "monster.edicion_especial.og_nico_hischier",
+      "monster.edicion_especial.og_tear_into_festival_season",
+      "monster.edicion_especial.og_hardik_pandya",
+      "monster.edicion_especial.og_hardik_pandya_2",
+      "monster.edicion_especial.og_rema_x_fireboy_the_geng",
+      "monster.edicion_especial.og_ayumu_hirano",
+      "monster.edicion_especial.og_anna_tsuchiya",
+      "monster.edicion_especial.og_win_a_mustang_rtr",
+      "monster.original.mega_og",
+      "monster.original.og_export",
+      "monster.original.og_taurine_drink",
+      "monster.original.og_black",
+      "monster.original.og_botella_japonesa",
+      "monster.original_2"
+    ]},
+    {"nombre": "Ultra Zero", "latas": [
+      "monster.ultra_zero",
+      "monster.edicion_especial.uz_call_of_duty_warzone_mobile",
+      "monster.edicion_especial.uz_call_of_duty_modern_warfare_iv",
+      "monster.edicion_especial.uz_call_of_duty_modern_warfare_iii",
+      "monster.edicion_especial.uz_halo_3",
+      "monster.edicion_especial.uz_apex_legends",
+      "monster.edicion_especial.uz_apex_legends_2",
+      "monster.edicion_especial.uz_apex_legends_3",
+      "monster.edicion_especial.uz_apex_legends_4",
+      "monster.edicion_especial.uz_call_of_duty_black_ops_vii",
+      "monster.edicion_especial.uz_call_of_duty_black_ops_vi",
+      "monster.edicion_especial.uz_honor_of_kings",
+      "monster.edicion_especial.uz_kontra_k",
+      "monster.edicion_especial.uz_tear_into_festival_season",
+      "monster.edicion_especial.uz_ayumu_hirano",
+      "monster.ultra.mega_ultra_zero",
+      "monster.ultra_zero_black",
+      "monster.ultra_zero_2"
+    ]},
+    {"nombre": "Lo-Carb", "latas": [
+      "monster.original.lo_carb",
+      "monster.original.lo_carb_2",
+      "monster.original.lo_carb_3",
+      "monster.original.xxl_lo_carb",
+      "monster.edicion_especial.lc_call_of_duty_ghost",
+      "monster.edicion_especial.lc_halo",
+      "monster.edicion_especial.lc_dick_kramer",
+      "monster.edicion_especial.lc_unlock_the_vault",
+      "monster.edicion_especial.lc_apex_legends",
+      "monster.edicion_especial.lc_apex_legends_2",
+      "monster.edicion_especial.lc_apex_legends_3",
+      "monster.edicion_especial.lc_apex_legends_4",
+      "monster.edicion_especial.lc_tear_into_festival_season",
+      "monster.original.lo_carb_mega",
+      "monster.edicion_especial.lc_battlefield"
+    ]},
+    {"nombre": "Absolutely Zero", "latas": [
+      "monster.original.absolutely_zero_2",
+      "monster.original.absolutely_zero_mini",
+      "monster.original.absolutely_zero_3",
+      "monster.original.absolutely_zero_4",
+      "monster.original.absolutely_zero_5",
+      "monster.edicion_especial.az_assassins_creed_4",
+      "monster.edicion_especial.az_call_of_duty_ghost",
+      "monster.edicion_especial.az_call_of_duty_infinite_warfare",
+      "monster.edicion_especial.az_battlefield"
+    ]},
+    {"nombre": "Mango Loco", "latas": [
+      "monster.mango_loco",
+      "monster.edicion_especial.ml_call_of_duty_warzone_mobile",
+      "monster.edicion_especial.ml_call_of_duty_modern_warfare_iv",
+      "monster.edicion_especial.ml_call_of_duty_modern_warfare_iii",
+      "monster.edicion_especial.ml_call_of_duty_black_ops_vii",
+      "monster.edicion_especial.ml_call_of_duty_black_ops_vi",
+      "monster.juice.mega_mango_loco",
+      "monster.mango_loco_black"
+    ]},
+    {"nombre": "Assault", "latas": [
+      "monster.original.assault",
+      "monster.original.assault_2",
+      "monster.original.assault_3",
+      "monster.edicion_especial.as_call_of_duty_modern_warfare_ii",
+      "monster.edicion_especial.az_call_of_duty_advanced_warfare",
+      "monster.edicion_especial.as_apex_legends",
+      "monster.edicion_especial.as_apex_legends_2"
+    ]},
+    {"nombre": "X-presso Hammer", "latas": [
+      "monster.x_presso.hammer_1",
+      "monster.x_presso.hammer_2",
+      "monster.x_presso.hammer_3",
+      "monster.x_presso.hammer_4",
+      "monster.x_presso.hammer_5",
+      "monster.x_presso.hammer_6"
+    ]},
+    {"nombre": "Juice Ripper", "latas": [
+      "monster.juice_ripper",
+      "monster.juice_ripper_2",
+      "monster.juice_ripper_3",
+      "monster.edicion_especial.rp_assassins_creed_3",
+      "monster.edicion_especial.rp_call_of_duty_infinite_warfare"
+    ]},
+    {"nombre": "Zero Sugar", "latas": [
+      "monster.original.zero_sugar",
+      "monster.original.zero_sugar_2",
+      "monster.original.zero_sugar_3",
+      "monster.original.mega_og_zero_sugar",
+      "monster.original.zero_sugar_4"
+    ]},
+    {"nombre": "Rehab Tea + Lemonade", "latas": [
+      "monster.rehab_tea_lemonade_3",
+      "monster.rehab_tea_lemonade_2",
+      "monster.rehab_tea_lemonade",
+      "monster.rehab_tea_lemonade_4"
+    ]},
+    {"nombre": "Full Throttle", "latas": [
+      "monster.original.full_throttle",
+      "monster.edicion_especial.lewis_hamilton_zero_sugar",
+      "monster.edicion_especial.full_throttle",
+      "monster.edicion_especial.top_speed"
+    ]},
+    {"nombre": "Pipeline Punch", "latas": [
+      "monster.pipeline_punch",
+      "monster.juice.pipeline_punch_botella_japonesa",
+      "monster.pipeline_punch_2"
+    ]},
+    {"nombre": "Beast Tea Original", "latas": [
+      "monster.beast_tea_original",
+      "monster.beast_tea_original_2",
+      "monster.nasty_beast_original"
+    ]},
+    {"nombre": "Beast Tea Tea + Lemonade", "latas": [
+      "monster.beast_tea_tea_lemonade",
+      "monster.beast_tea_tea_lemonade_2",
+      "monster.nasty_beast_tea_lemonade"
+    ]},
+    {"nombre": "Hydro Tropical Thunder", "latas": [
+      "monster.hydro_tropical_thunder_2",
+      "monster.hydro_tropical_thunder",
+      "monster.hydro_tropical_thunder_3"
+    ]},
+    {"nombre": "Muscle Vainilla", "latas": [
+      "monster.muscle_vainilla",
+      "monster.muscle_vainilla_2",
+      "monster.muscle_vainilla_3"
+    ]},
+    {"nombre": "Muscle Chocolate", "latas": [
+      "monster.muscle_chocolate",
+      "monster.muscle_chocolate_2",
+      "monster.muscle_chocolate_3"
+    ]},
+    {"nombre": "Juice Khaos", "latas": [
+      "monster.juice_khaos",
+      "monster.juice_khaos_2",
+      "monster.juice_khaos_3"
+    ]},
+    {"nombre": "Rehab Raspberry Tea", "latas": [
+      "monster.rehab_raspberry_tea",
+      "monster.rehab_raspberry_tea_2",
+      "monster.rehab_raspberry_tea_3"
+    ]},
+    {"nombre": "Gronk", "latas": [
+      "monster.original.gronk",
+      "monster.original.gronk_2",
+      "monster.edicion_especial.gronk"
+    ]},
+    {"nombre": "Lewis Hamilton Stars", "latas": [
+      "monster.edicion_especial.lewis_hamilton_zero_sugar_tres_stars",
+      "monster.edicion_especial.lewis_hamilton_zero_sugar_cinco_stars",
+      "monster.edicion_especial.lewis_hamilton_zero_sugar_seis_stars"
+    ]},
+    {"nombre": "Java Mean Bean", "latas": [
+      "monster.java_mean_bean",
+      "monster.java.mean_bean_old"
+    ]},
+    {"nombre": "Java Loca Moca", "latas": [
+      "monster.java_loca_moca",
+      "monster.java.loca_moca_old"
+    ]},
+    {"nombre": "Java Vanilla Light", "latas": [
+      "monster.java_vanilla_light",
+      "monster.java.vanilla_light_old"
+    ]},
+    {"nombre": "Java Kona Cappuccino", "latas": [
+      "monster.java_kona_cappuccino",
+      "monster.java_kona_cappuccino_2"
+    ]},
+    {"nombre": "Ultra Sunrise", "latas": [
+      "monster.ultra_sunrise",
+      "monster.ultra_sunrise_2"
+    ]},
+    {"nombre": "Ultra Strawberry Dreams", "latas": [
+      "monster.ultra_strawberry_dreams",
+      "monster.ultra_strawberry_dreams_2"
+    ]},
+    {"nombre": "Ultra Fantasy Ruby Red", "latas": [
+      "monster.ultra_fantasy_ruby_red",
+      "monster.ultra_fantasy_ruby_red_2"
+    ]},
+    {"nombre": "Ultra Citron", "latas": [
+      "monster.ultra_citron",
+      "monster.ultra_citra"
+    ]},
+    {"nombre": "Dragon Ice Tea Lemon", "latas": [
+      "monster.dragon_ice_tea_lemon",
+      "monster.dragon_lemon_tea"
+    ]},
+    {"nombre": "Dragon Ice Tea Peach", "latas": [
+      "monster.dragon_ice_tea_peach",
+      "monster.dragon_peach_tea"
+    ]},
+    {"nombre": "Dragon Green Tea", "latas": [
+      "monster.dragon_green_tea_2",
+      "monster.dragon_green_tea"
+    ]},
+    {"nombre": "Tour Water", "latas": [
+      "monster.tour_water_deep_well_water",
+      "monster.tour_water_its_just_water"
+    ]},
+    {"nombre": "Tour Water Sparkling", "latas": [
+      "monster.tour_water_sparkling_deep_well_water",
+      "monster.tour_water_its_just_water_sparkling"
+    ]},
+    {"nombre": "The Beast Mean Green", "latas": [
+      "monster.the_beast_mean_green",
+      "monster.the_beast_mean_green_2"
+    ]},
+    {"nombre": "The Beast White Haze", "latas": [
+      "monster.the_beast_white_haze",
+      "monster.the_beast_white_haze_2"
+    ]},
+    {"nombre": "The Beast Peach Perfect", "latas": [
+      "monster.the_beast_peach_perfect",
+      "monster.the_beast_peach_perfect_2"
+    ]},
+    {"nombre": "The Beast Scary Berries", "latas": [
+      "monster.the_beast_scary_berries",
+      "monster.the_beast_scary_berries_2"
+    ]},
+    {"nombre": "Blind Lemon Original Lemonade", "latas": [
+      "monster.blind_lemon_original_lemonade",
+      "monster.blind_lemon_original_lemonade_2"
+    ]},
+    {"nombre": "Blind Lemon Strawberry Lemonade", "latas": [
+      "monster.blind_lemon_strawberry_lemonade",
+      "monster.blind_lemon_strawberry_lemonade_2"
+    ]},
+    {"nombre": "Hydro Mean Green", "latas": [
+      "monster.hydro_mean_green",
+      "monster.hydro_mean_green_2"
+    ]},
+    {"nombre": "Hydro Manic Melon", "latas": [
+      "monster.hydro_manic_melon",
+      "monster.hydro_manic_melon_2"
+    ]},
+    {"nombre": "Hydro Zero Sugar", "latas": [
+      "monster.hydro_zero_sugar_2",
+      "monster.hydro_zero_sugar"
+    ]},
+    {"nombre": "Hydro Blue Ice", "latas": [
+      "monster.hydro_blue_ice_2",
+      "monster.hydro_blue_ice"
+    ]},
+    {"nombre": "Hydro Purple Passion", "latas": [
+      "monster.hydro_purple_passion_2",
+      "monster.hydro_purple_passion"
+    ]},
+    {"nombre": "Muscle Strawberry", "latas": [
+      "monster.muscle_strawberry",
+      "monster.muscle_strawberry_2"
+    ]},
+    {"nombre": "Super Dry", "latas": [
+      "monster.nitrous_super_dry",
+      "monster.extra_strength_super_dry"
+    ]},
+    {"nombre": "Killer-B", "latas": [
+      "monster.nitrous_killer_b",
+      "monster.extra_strength_killer_b"
+    ]},
+    {"nombre": "Anti Gravity", "latas": [
+      "monster.nitrous_anti_gravity",
+      "monster.extra_strength_anti_gravity"
+    ]},
+    {"nombre": "Juice Monarch", "latas": [
+      "monster.juice_monarch",
+      "monster.juice_monarch_mega"
+    ]},
+    {"nombre": "Juice Aussie Lemonade", "latas": [
+      "monster.juice_aussie_lemonade",
+      "monster.juice_aussie_lemonade_2"
+    ]},
+    {"nombre": "Juice MIXXD Punch", "latas": [
+      "monster.juice_mixxd_punch",
+      "monster.juice_mixxd_punch_2"
+    ]},
+    {"nombre": "Super Fuel Blue Ice", "latas": [
+      "monster.super_fuel_blue_ice",
+      "monster.super_fuel_blue_ice_2"
+    ]},
+    {"nombre": "Rehab Peach Tea", "latas": [
+      "monster.rehab_peach_tea",
+      "monster.rehab_peach_tea_2"
+    ]},
+    {"nombre": "Rehab Green Tea", "latas": [
+      "monster.rehab_green_tea",
+      "monster.rehab_green_tea_2"
+    ]},
+    {"nombre": "Rehab Watermelon", "latas": [
+      "monster.rehab_watermelon",
+      "monster.rehab_watermelon_2"
+    ]},
+    {"nombre": "Rehab Tea + Orangeade", "latas": [
+      "monster.rehab_tea_orangeade",
+      "monster.rehab_tea_orangeade_2"
+    ]},
+    {"nombre": "Dub Edition", "latas": [
+      "monster.original.dub_edition",
+      "monster.original.dub_edition_2"
+    ]},
+    {"nombre": "Mutant Gold Strike", "latas": [
+      "monster.original.mutant_amarilla",
+      "monster.original.mutant_gold_strike"
+    ]},
+    {"nombre": "Mutant Red Dawn", "latas": [
+      "monster.original.mutant_naranja",
+      "monster.original.mutant_red_dawn"
+    ]},
+    {"nombre": "Mutant Green Flavor", "latas": [
+      "monster.original.mutant_verde",
+      "monster.original.mutant_green_flavor"
+    ]},
+    {"nombre": "M3", "latas": [
+      "monster.original.m3",
+      "monster.original.m3_2"
+    ]},
+    {"nombre": "Uber Monster", "latas": [
+      "monster.original.uber_monster",
+      "monster.original.uber_monster_2"
+    ]},
+    {"nombre": "Lando Norris Zero Sugar", "latas": [
+      "monster.edicion_especial.lando_norris_zero_sugar",
+      "monster.edicion_especial.lando_norris_zero_sugar_gold"
+    ]},
+    {"nombre": "VR46 / The Doctor", "latas": [
+      "monster.edicion_especial.vr46_the_doctor",
+      "monster.edicion_especial.vr46_the_doctor_black"
+    ]}
+  ]
+}
