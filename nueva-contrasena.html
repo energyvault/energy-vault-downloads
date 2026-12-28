@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<!--
+  Página para elegir la contraseña nueva.
+  Se abre desde el correo "Reset password" de Supabase
+  (plantillas_correo/recuperar_contrasena.html), que trae ?token_hash=...
+
+  El token se usa recién al tocar "Guardar contraseña": así los
+  antivirus de correo que abren los enlaces solos no lo gastan.
+-->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#101810">
+  <title>Energy Vault | Nueva contraseña</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <style>
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: radial-gradient(circle at top, #1b2a1b 0%, #101810 45%, #090d09 100%);
+      color: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .container { width: 100%; max-width: 460px; text-align: center; }
+
+    .logo { width: 84px; height: 84px; margin-bottom: 22px; border-radius: 20px; }
+
+    .card {
+      padding: 32px 28px;
+      border-radius: 22px;
+      background: rgba(20, 28, 20, 0.94);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    h1 { margin: 0 0 12px; font-size: 25px; line-height: 1.25; }
+    p { margin: 0; color: #c8cec8; font-size: 16px; line-height: 1.55; }
+
+    form { margin-top: 24px; text-align: left; }
+
+    label { display: block; margin: 0 0 6px; font-size: 14px; color: #c8cec8; }
+
+    input[type="password"], input[type="text"] {
+      width: 100%;
+      margin-bottom: 16px;
+      padding: 14px;
+      border-radius: 12px;
+      border: 1px solid #3a4a38;
+      background: #0c120c;
+      color: #ffffff;
+      font-size: 16px;
+    }
+
+    input:focus-visible, button:focus-visible, a:focus-visible {
+      outline: 2px solid #8fd14f;
+      outline-offset: 2px;
+    }
+
+    .mostrar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+      cursor: pointer;
+    }
+
+    .mostrar input { width: 18px; height: 18px; margin: 0; accent-color: #6dbe45; }
+
+    .error { margin-bottom: 16px; color: #ff9d8f; font-size: 15px; }
+
+    .boton {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      border: 0;
+      border-radius: 14px;
+      background: #6dbe45;
+      color: #07100a;
+      font: bold 17px Arial, Helvetica, sans-serif;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .boton:disabled { opacity: 0.6; cursor: default; }
+
+    a.boton { margin-top: 24px; }
+
+    .circulo {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: #1fa34a;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .circulo.alerta { background: #8a5a14; }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <img class="logo" src="icons/Icon-192.png" alt="Energy Vault">
+
+    <section class="card" id="paso-formulario">
+      <h1 data-t="titulo"></h1>
+      <p data-t="ayuda"></p>
+
+      <form id="formulario" novalidate>
+        <label for="nueva" data-t="nueva"></label>
+        <input id="nueva" type="password" autocomplete="new-password">
+
+        <label for="repetir" data-t="repetir"></label>
+        <input id="repetir" type="password" autocomplete="new-password">
+
+        <label class="mostrar">
+          <input id="mostrar" type="checkbox">
+          <span data-t="mostrar"></span>
+        </label>
+
+        <p class="error" id="error" role="alert" hidden></p>
+
+        <button class="boton" id="guardar" type="submit" data-t="guardar"></button>
+      </form>
+    </section>
+
+    <section class="card" id="paso-listo" role="status" hidden>
+      <div class="circulo" aria-hidden="true">✓</div>
+      <h1 data-t="listoTitulo"></h1>
+      <p data-t="listoTexto"></p>
+      <a class="boton" href="/" data-t="irWeb"></a>
+    </section>
+
+    <section class="card" id="paso-vencido" role="status" hidden>
+      <div class="circulo alerta" aria-hidden="true">!</div>
+      <h1 data-t="vencidoTitulo"></h1>
+      <p data-t="vencidoTexto"></p>
+      <a class="boton" href="/" data-t="irWeb"></a>
+    </section>
+  </main>
+
+  <script>
+    // Mismos datos públicos que lib/main.dart.
+    const SUPABASE_URL = 'https://rojiajxdcjukghxzziao.supabase.co';
+    const SUPABASE_KEY = 'sb_publishable_iVQf5Yo_SJCzmhvMRJD_4Q_K1ImUI2e';
+
+    const TEXTOS = {
+      es: {
+        titulo: 'Elegí tu contraseña nueva',
+        ayuda: 'Tiene que tener al menos 8 caracteres.',
+        nueva: 'Contraseña nueva',
+        repetir: 'Repetí la contraseña',
+        mostrar: 'Mostrar contraseña',
+        guardar: 'Guardar contraseña',
+        guardando: 'Guardando…',
+        listoTitulo: '¡Contraseña cambiada!',
+        listoTexto: 'Ya podés volver a Energy Vault e iniciar sesión con tu contraseña nueva.',
+        vencidoTitulo: 'Este enlace ya no sirve',
+        vencidoTexto: 'Venció o ya se usó. En Energy Vault tocá "Olvidé mi contraseña" para pedir otro y abrí el último correo que te llegue.',
+        irWeb: 'Ir a Energy Vault',
+        corta: 'La contraseña debe tener al menos 8 caracteres.',
+        distintas: 'Las contraseñas no coinciden.',
+        filtrada: 'Esta contraseña apareció en filtraciones de datos conocidas. Elegí otra distinta.',
+        igual: 'Esa ya es tu contraseña actual. Elegí otra distinta.',
+        debil: 'La contraseña no cumple los requisitos. Probá con una más larga.',
+        intentos: 'Demasiados intentos. Esperá unos minutos e intentá de nuevo.',
+        conexion: 'No se pudo conectar. Revisá tu conexión e intentá de nuevo.'
+      },
+      en: {
+        titulo: 'Choose your new password',
+        ayuda: 'It must be at least 8 characters long.',
+        nueva: 'New password',
+        repetir: 'Repeat the password',
+        mostrar: 'Show password',
+        guardar: 'Save password',
+        guardando: 'Saving…',
+        listoTitulo: 'Password changed!',
+        listoTexto: 'You can now return to Energy Vault and sign in with your new password.',
+        vencidoTitulo: 'This link no longer works',
+        vencidoTexto: 'It expired or was already used. In Energy Vault, request a new password reset and open the latest email you receive.',
+        irWeb: 'Go to Energy Vault',
+        corta: 'The password must be at least 8 characters long.',
+        distintas: 'The passwords do not match.',
+        filtrada: 'This password has appeared in known data leaks. Choose a different one.',
+        igual: 'That is already your current password. Choose a different one.',
+        debil: 'The password does not meet the requirements. Try a longer one.',
+        intentos: 'Too many attempts. Wait a few minutes and try again.',
+        conexion: 'Could not connect. Check your connection and try again.'
+      },
+      pt: {
+        titulo: 'Escolha sua nova senha',
+        ayuda: 'Ela precisa ter pelo menos 8 caracteres.',
+        nueva: 'Nova senha',
+        repetir: 'Repita a senha',
+        mostrar: 'Mostrar senha',
+        guardar: 'Salvar senha',
+        guardando: 'Salvando…',
+        listoTitulo: 'Senha alterada!',
+        listoTexto: 'Agora você pode voltar ao Energy Vault e entrar com sua nova senha.',
+        vencidoTitulo: 'Este link não funciona mais',
+        vencidoTexto: 'Ele venceu ou já foi usado. No Energy Vault, peça uma nova recuperação de senha e abra o último e-mail que receber.',
+        irWeb: 'Ir para o Energy Vault',
+        corta: 'A senha deve ter pelo menos 8 caracteres.',
+        distintas: 'As senhas não coincidem.',
+        filtrada: 'Esta senha apareceu em vazamentos de dados conhecidos. Escolha outra.',
+        igual: 'Essa já é sua senha atual. Escolha outra.',
+        debil: 'A senha não cumpre os requisitos. Tente uma mais longa.',
+        intentos: 'Muitas tentativas. Espere alguns minutos e tente de novo.',
+        conexion: 'Não foi possível conectar. Verifique sua conexão e tente de novo.'
+      }
+    };
+
+    // Español para quien usa español; portugués para portugués;
+    // inglés para el resto.
+    const idioma = navigator.language.toLowerCase().slice(0, 2);
+    const lang = TEXTOS[idioma] ? idioma : 'en';
+    const t = TEXTOS[lang];
+
+    document.documentElement.lang = lang;
+    for (const el of document.querySelectorAll('[data-t]')) {
+      el.textContent = t[el.dataset.t];
+    }
+
+    const $ = (id) => document.getElementById(id);
+    const tokenHash = new URLSearchParams(location.search).get('token_hash');
+
+    // Sesión temporal, solo en memoria. El token del correo sirve una
+    // vez: si después falla el guardado, se reintenta con esta sesión.
+    let accessToken = null;
+
+    function mostrarPaso(id) {
+      for (const paso of ['paso-formulario', 'paso-listo', 'paso-vencido']) {
+        $(paso).hidden = paso !== id;
+      }
+    }
+
+    function mostrarError(texto) {
+      $('error').textContent = texto;
+      $('error').hidden = !texto;
+    }
+
+    async function llamar(metodo, ruta, cuerpo) {
+      const headers = { apikey: SUPABASE_KEY, 'Content-Type': 'application/json' };
+      if (accessToken) headers.Authorization = 'Bearer ' + accessToken;
+
+      const respuesta = await fetch(SUPABASE_URL + '/auth/v1/' + ruta, {
+        method: metodo,
+        headers,
+        body: cuerpo ? JSON.stringify(cuerpo) : undefined
+      });
+      const datos = await respuesta.json().catch(() => ({}));
+      return { ok: respuesta.ok, status: respuesta.status, datos };
+    }
+
+    // Igual que LeakedPasswordService en la app: solo salen los primeros
+    // 5 caracteres del SHA-1, y si el control falla no bloquea.
+    async function estaFiltrada(password) {
+      try {
+        const bytes = await crypto.subtle.digest('SHA-1', new TextEncoder().encode(password));
+        const hash = [...new Uint8Array(bytes)]
+          .map((b) => b.toString(16).padStart(2, '0')).join('').toUpperCase();
+        const respuesta = await fetch(
+          'https://api.pwnedpasswords.com/range/' + hash.slice(0, 5),
+          { signal: AbortSignal.timeout(5000) }
+        );
+        if (!respuesta.ok) return false;
+        const lineas = (await respuesta.text()).split('\n');
+        return lineas.some((linea) => {
+          const [sufijo, veces] = linea.trim().split(':');
+          return sufijo === hash.slice(5) && Number(veces) > 0;
+        });
+      } catch (_) {
+        return false;
+      }
+    }
+
+    async function guardar(password) {
+      if (await estaFiltrada(password)) return mostrarError(t.filtrada);
+
+      if (!accessToken) {
+        const r = await llamar('POST', 'verify', { type: 'recovery', token_hash: tokenHash });
+        if (r.status === 429) return mostrarError(t.intentos);
+        if (r.status >= 500) return mostrarError(t.conexion);
+        if (!r.ok || !r.datos.access_token) return mostrarPaso('paso-vencido');
+        accessToken = r.datos.access_token;
+      }
+
+      const r = await llamar('PUT', 'user', { password });
+      if (!r.ok) {
+        const codigo = r.datos.error_code || r.datos.code;
+        if (codigo === 'same_password') return mostrarError(t.igual);
+        if (codigo === 'weak_password') return mostrarError(t.debil);
+        if (r.status === 429) return mostrarError(t.intentos);
+        if (r.status === 401 || r.status === 403) return mostrarPaso('paso-vencido');
+        return mostrarError(t.conexion);
+      }
+
+      mostrarPaso('paso-listo');
+
+      // Cierra la sesión temporal; si falla no importa, vence sola.
+      llamar('POST', 'logout?scope=local').catch(() => {});
+    }
+
+    $('mostrar').addEventListener('change', (e) => {
+      const tipo = e.target.checked ? 'text' : 'password';
+      $('nueva').type = tipo;
+      $('repetir').type = tipo;
+    });
+
+    $('formulario').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      mostrarError('');
+
+      const password = $('nueva').value;
+      if (password.length < 8) return mostrarError(t.corta);
+      if (password !== $('repetir').value) return mostrarError(t.distintas);
+
+      $('guardar').disabled = true;
+      $('guardar').textContent = t.guardando;
+      try {
+        await guardar(password);
+      } catch (_) {
+        mostrarError(t.conexion);
+      } finally {
+        $('guardar').disabled = false;
+        $('guardar').textContent = t.guardar;
+      }
+    });
+
+    if (!tokenHash) mostrarPaso('paso-vencido');
+  </script>
+</body>
+</html>
